@@ -1,0 +1,99 @@
+/*
+ * 设计令牌（方案 9.2）。除这六个基础色外，所有颜色都从它们混合派生，
+ * 禁止在组件里写魔法色值。
+ */
+:root {
+  /* ── 基础色 ── */
+  --ink: #0b0d0f;
+  --ivory: #f3eee4;
+  --ember: #ff7247;
+  --sea-glass: #7ec9bd;
+  --brass: #d8b477;
+  --text: #f5f0e7;
+  --muted-dark: #6d6b66;
+
+  /* ── 派生表面与描边 ── */
+  --surface-1: color-mix(in srgb, var(--ivory) 5%, var(--ink));
+  --surface-2: color-mix(in srgb, var(--ivory) 9%, var(--ink));
+  --surface-3: color-mix(in srgb, var(--ivory) 14%, var(--ink));
+  --surface-hover: color-mix(in srgb, var(--ivory) 12%, var(--ink));
+  --border: color-mix(in srgb, var(--ivory) 14%, transparent);
+  --border-strong: color-mix(in srgb, var(--ivory) 28%, transparent);
+  --scrim: color-mix(in srgb, var(--ink) 72%, transparent);
+  --scrim-soft: color-mix(in srgb, var(--ink) 44%, transparent);
+  --overlay-top: color-mix(in srgb, var(--ink) 78%, transparent);
+  --overlay-bottom: color-mix(in srgb, var(--ink) 86%, transparent);
+
+  /* ── 文字 ── */
+  --text-muted: color-mix(in srgb, var(--text) 66%, var(--ink));
+  --text-faint: color-mix(in srgb, var(--text) 46%, var(--ink));
+  --on-ember: var(--ink);
+  --on-ivory: var(--ink);
+  --paper-muted: var(--muted-dark);
+
+  /* ── 状态色（只复用基础色） ── */
+  --tone-sea: var(--sea-glass);
+  --tone-brass: var(--brass);
+  --tone-ember: var(--ember);
+  --tone-neutral: var(--text-muted);
+  --focus-ring: var(--ember);
+
+  /* ── 字体 ── */
+  --font-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif;
+  --font-sans: 'Noto Sans SC', 'Microsoft YaHei UI', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'Bahnschrift', 'Cascadia Code', ui-monospace, 'Consolas', monospace;
+
+  /* ── 字号与节奏（8px 体系：12/16/24/32/48） ── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 28px;
+  --font-size-hero: clamp(38px, 4.6vw, 64px);
+
+  --line-height-body: 1.75;
+  --line-height-tight: 1.12;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* ── 命中区与布局 ── */
+  --hit-min: 44px;
+  --titlebar-height: 48px;
+  --sidebar-width: 232px;
+  --control-bar-height: 64px;
+
+  /* ── 动效（只允许 opacity / transform） ── */
+  --motion-hover: 160ms ease-out;
+  --motion-panel: 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --motion-fade: 200ms linear;
+  --autohide-delay: 2500ms;
+
+  /* ── 层级 ── */
+  --z-base: 1;
+  --z-sticky: 10;
+  --z-drawer: 40;
+  --z-menu: 50;
+  --z-modal: 60;
+
+  --shadow-panel: 0 12px 32px color-mix(in srgb, var(--ink) 64%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-hover: 0ms;
+    --motion-panel: 0ms;
+    --motion-fade: 0ms;
+  }
+}

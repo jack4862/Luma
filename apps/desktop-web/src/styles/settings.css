@@ -1,0 +1,149 @@
+/* 设置与诊断。 */
+
+.settings {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 880px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}
+
+.settings__head {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.settings__title {
+  font-size: var(--font-size-xl);
+}
+
+.settings__sub {
+  color: var(--text-muted);
+}
+
+.settings__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  min-height: var(--hit-min);
+}
+
+.settings__row > select,
+.settings__row > .select {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.settings__label {
+  flex: 0 1 auto;
+  min-width: 0;
+  color: var(--text-muted);
+}
+
+.settings__range {
+  flex: 1;
+  min-width: 0;
+  height: var(--hit-min);
+  accent-color: var(--ember);
+}
+
+.settings__value {
+  flex: none;
+  width: 48px;
+  text-align: right;
+  font-size: var(--font-size-sm);
+}
+
+.settings__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.settings__diagnostics {
+  scroll-margin-top: var(--space-4);
+}
+
+/* ── 快捷键编辑器 ─────────────────────────────────────── */
+.shortcuts {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.shortcuts__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.shortcuts__head .panel__desc {
+  margin: 0;
+}
+
+.shortcuts__list {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.shortcut {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--hit-min);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.shortcut--capturing {
+  border-color: var(--ember);
+  background: color-mix(in srgb, var(--ember) 10%, transparent);
+}
+
+.shortcut__main {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.shortcut__label {
+  font-size: var(--font-size-base);
+}
+
+.shortcut__hint {
+  color: var(--text-faint);
+  font-size: var(--font-size-xs);
+}
+
+.shortcut__key {
+  min-width: 108px;
+  padding: 4px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: var(--font-size-sm);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.shortcut__actions {
+  display: flex;
+  gap: var(--space-1);
+}
+
+@media (max-width: 640px) {
+  .shortcut {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .shortcut__key {
+    justify-self: start;
+  }
+}

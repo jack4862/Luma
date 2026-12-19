@@ -1,0 +1,74 @@
+{
+ "metas": [
+  {
+   "id": "tt0133093",
+   "imdb_id": "tt0133093",
+   "type": "movie",
+   "name": "The Matrix",
+   "releaseInfo": "1999",
+   "poster": "https://images.metahub.space/poster/small/tt0133093/img",
+   "background": "https://images.metahub.space/background/medium/tt0133093/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt0133093",
+    "hasScheduledVideos": false
+   }
+  },
+  {
+   "id": "tt10838180",
+   "imdb_id": "tt10838180",
+   "type": "movie",
+   "name": "The Matrix Resurrections",
+   "releaseInfo": "2021",
+   "poster": "https://images.metahub.space/poster/small/tt10838180/img",
+   "background": "https://images.metahub.space/background/medium/tt10838180/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt10838180",
+    "hasScheduledVideos": false
+   }
+  },
+  {
+   "id": "tt0234215",
+   "imdb_id": "tt0234215",
+   "type": "movie",
+   "name": "The Matrix Reloaded",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0234215/img",
+   "background": "https://images.metahub.space/background/medium/tt0234215/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt0234215",
+    "hasScheduledVideos": false
+   }
+  },
+  {
+   "id": "tt0242653",
+   "imdb_id": "tt0242653",
+   "type": "movie",
+   "name": "The Matrix Revolutions",
+   "releaseInfo": "2003",
+   "poster": "https://images.metahub.space/poster/small/tt0242653/img",
+   "background": "https://images.metahub.space/background/medium/tt0242653/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt0242653",
+    "hasScheduledVideos": false
+   }
+  },
+  {
+   "id": "tt30849138",
+   "imdb_id": "tt30849138",
+   "type": "movie",
+   "name": "Matrix: Generation",
+   "releaseInfo": "2024",
+   "poster": "https://images.metahub.space/poster/small/tt30849138/img",
+   "background": "https://images.metahub.space/background/medium/tt30849138/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt30849138",
+    "hasScheduledVideos": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,677 @@
+/*
+ * overlay 控制层。窗口完全透明，控制层只画顶栏、底栏与抽屉。
+ * 播放期间只允许 opacity / transform 动画，不使用背景滤镜。
+ */
+
+.ov {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: transparent;
+  color: var(--text);
+}
+
+.ov--hidden {
+  cursor: none;
+}
+
+.ov__surface {
+  position: absolute;
+  inset: 0;
+}
+
+/* 无边框播放窗口：四边/四角缩放热区；拖动顶部栏移动。 */
+.ov-resize {
+  position: absolute;
+  z-index: 40;
+  touch-action: none;
+}
+
+.ov-resize--n,
+.ov-resize--s {
+  left: 12px;
+  right: 12px;
+  height: 6px;
+  cursor: ns-resize;
+}
+
+.ov-resize--n {
+  top: 0;
+}
+
+.ov-resize--s {
+  bottom: 0;
+}
+
+.ov-resize--e,
+.ov-resize--w {
+  top: 12px;
+  bottom: 12px;
+  width: 6px;
+  cursor: ew-resize;
+}
+
+.ov-resize--e {
+  right: 0;
+}
+
+.ov-resize--w {
+  left: 0;
+}
+
+.ov-resize--ne,
+.ov-resize--nw,
+.ov-resize--se,
+.ov-resize--sw {
+  width: 12px;
+  height: 12px;
+}
+
+.ov-resize--ne {
+  top: 0;
+  right: 0;
+  cursor: nesw-resize;
+}
+
+.ov-resize--nw {
+  top: 0;
+  left: 0;
+  cursor: nwse-resize;
+}
+
+.ov-resize--se {
+  bottom: 0;
+  right: 0;
+  cursor: nwse-resize;
+}
+
+.ov-resize--sw {
+  bottom: 0;
+  left: 0;
+  cursor: nesw-resize;
+}
+
+.ov__chrome {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--motion-fade);
+}
+
+.ov__chrome--visible {
+  opacity: 1;
+}
+
+.ov__top,
+.ov__bottom {
+  pointer-events: auto;
+}
+
+.ov__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 64px;
+  padding: var(--space-3) var(--space-4);
+  background: linear-gradient(to bottom, var(--overlay-top), transparent);
+  cursor: grab;
+  touch-action: none;
+}
+
+.ov__top button {
+  cursor: pointer;
+}
+
+.ov--windowing,
+.ov--windowing .ov__top {
+  cursor: grabbing;
+}
+
+.ov__top .icon-btn {
+  cursor: pointer;
+}
+
+.ov__top .ov__close {
+  margin-left: 2px;
+}
+
+.ov__close:hover {
+  color: var(--ember);
+}
+
+.ov__title {
+  flex: 1;
+  min-width: 0;
+  padding: 0 var(--space-2);
+}
+
+.ov__title-main {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-serif);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+}
+
+.ov__title-sub {
+  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.ov__bottom {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-6) var(--space-4) var(--space-3);
+  background: linear-gradient(to top, var(--overlay-bottom), transparent);
+}
+
+.ov__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--control-bar-height);
+}
+
+.ov__controls-left,
+.ov__controls-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.ov__time {
+  padding-left: var(--space-2);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+.ov__time-sep {
+  color: var(--text-muted);
+}
+
+/* overlay 内只保留 transform / opacity 过渡。 */
+.ov .icon-btn,
+.ov .btn {
+  transition:
+    transform var(--motion-hover),
+    opacity var(--motion-hover);
+}
+
+/* ── 进度条：命中高度 28px ─────────────────────────────── */
+.ov-timeline {
+  position: relative;
+  height: 28px;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.ov-timeline--unknown {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.ov-timeline__track {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  height: 4px;
+  margin-top: -2px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--border-strong);
+}
+
+.ov-timeline__fill {
+  position: absolute;
+  inset: 0;
+  background: var(--ember);
+  transform-origin: left center;
+}
+
+.ov-timeline__mark {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--ink);
+  opacity: 0.75;
+}
+
+.ov-timeline__cursor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ov-timeline__thumb {
+  position: absolute;
+  top: 50%;
+  right: -6px;
+  width: 12px;
+  height: 12px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: var(--ivory);
+  opacity: 0;
+  transition: opacity var(--motion-hover);
+}
+
+.ov-timeline:hover .ov-timeline__thumb,
+.ov-timeline:focus-visible .ov-timeline__thumb,
+.ov-timeline--dragging .ov-timeline__thumb {
+  opacity: 1;
+}
+
+/* 悬停/拖动进度条时的画面预览与时间提示：位于进度条上方，不拦截指针。 */
+.ov-timeline__preview {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  z-index: 5;
+  display: grid;
+  gap: 4px;
+  width: clamp(140px, 24vw, 184px);
+  padding: 6px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--ink) 94%, var(--ivory));
+  box-shadow: var(--shadow-panel);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.ov-timeline__preview-frame {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-sm);
+  background: var(--surface-3);
+}
+
+.ov-timeline__preview-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* 保留完整画面并允许留边，避免非 16:9 视频在预览框内被裁切。 */
+  object-fit: contain;
+}
+
+.ov-timeline__preview-state {
+  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.ov-timeline__preview-time {
+  color: var(--text);
+  font-size: var(--font-size-xs);
+  text-align: center;
+}
+
+/* ── 状态面板 ─────────────────────────────────────────── */
+.ov-panel {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-6);
+  pointer-events: none;
+}
+
+.ov-panel__card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  max-width: min(520px, 92vw);
+  padding: var(--space-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--ink) 90%, var(--ivory));
+  pointer-events: auto;
+}
+
+.ov-panel__card--wide {
+  max-width: min(640px, 92vw);
+  align-items: flex-start;
+}
+
+.ov-panel--risk .ov-panel__card {
+  border-color: color-mix(in srgb, var(--ember) 50%, transparent);
+}
+
+.ov-panel__poster {
+  flex: none;
+  width: 96px;
+  max-width: 96px;
+}
+
+.ov-panel__icon {
+  flex: none;
+  margin-top: 2px;
+  color: var(--ember);
+}
+
+.ov-panel__body {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.ov-panel__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.ov-panel__desc,
+.ov-panel__hint {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.ov-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+/* ── 提示条 ───────────────────────────────────────────── */
+.ov-notice {
+  position: absolute;
+  top: 76px;
+  left: 50%;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  max-width: min(520px, 92vw);
+  padding: var(--space-3) var(--space-2) var(--space-3) var(--space-4);
+  border: 1px solid color-mix(in srgb, var(--ember) 50%, transparent);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--ink) 92%, var(--ivory));
+  transform: translateX(-50%);
+}
+
+.ov-notice__body {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ov-notice__title {
+  font-weight: 600;
+}
+
+.ov-notice__desc,
+.ov-notice__id {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* ── 抽屉内容 ─────────────────────────────────────────── */
+.ov-drawer-note {
+  margin-bottom: var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.ov-chapters {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.ov-chapters__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--hit-min);
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  text-align: left;
+}
+
+.ov-chapters__item:hover {
+  background: var(--surface-2);
+}
+
+.ov-chapters__item--current {
+  color: var(--ember);
+  background: var(--surface-2);
+}
+
+.ov-chapters__title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ov-chapters__time {
+  flex: none;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.ov-diag {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border);
+}
+
+.ov-diag:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.ov-diag__title {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ov-diag__row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--font-size-sm);
+}
+
+.ov-diag__label {
+  flex: none;
+  color: var(--text-muted);
+}
+
+.ov-diag__value {
+  min-width: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.ov-volume {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+}
+
+.ov-volume__range {
+  flex: 1;
+  min-width: 0;
+  height: var(--hit-min);
+  accent-color: var(--ember);
+}
+
+.ov-volume__value {
+  flex: none;
+  width: 44px;
+  text-align: right;
+  font-size: var(--font-size-sm);
+}
+
+/* ── 画面与缩放菜单 ───────────────────────────────────── */
+.ov-zoom {
+  padding: var(--space-2) var(--space-3);
+}
+
+.ov-zoom__actions {
+  display: flex;
+  gap: var(--space-2);
+  padding: 0 var(--space-3) var(--space-2);
+}
+
+.ov-zoom__btn {
+  flex: 1;
+  justify-content: center;
+  min-height: var(--hit-min);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+.menu__hint {
+  padding: 0 var(--space-3) var(--space-2);
+  color: var(--text-faint);
+  font-size: var(--font-size-xs);
+  line-height: 1.5;
+}
+
+/* 恢复中面板的加载图标（非终态，不使用警示色） */
+.ov-panel__icon--spin {
+  color: var(--text-muted);
+}
+
+/* ── 画面状态徽标 ─────────────────────────────────────── */
+.ov__pic-badge {
+  flex: none;
+  padding: 2px var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+  white-space: nowrap;
+}
+
+/* ── 播放信息面板（Tab） ──────────────────────────────── */
+.ov-info {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  width: min(780px, 94vw);
+  max-height: calc(100% - 88px);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--ink) 92%, var(--ivory));
+  box-shadow: var(--shadow-panel);
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+
+.ov-info__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+
+.ov-info__titles {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ov-info__title {
+  font-size: var(--font-size-md);
+}
+
+.ov-info__hint {
+  color: var(--text-faint);
+  font-size: var(--font-size-xs);
+}
+
+.ov-info__body {
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-4) var(--space-4);
+}
+
+.ov-info__loading,
+.ov-info__error {
+  padding: var(--space-2) 0;
+  font-size: var(--font-size-sm);
+}
+
+.ov-info__error {
+  color: var(--tone-ember);
+}
+
+.ov-info__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-6);
+}
+
+@media (max-width: 720px) {
+  .ov-info__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.ov-info__section {
+  display: grid;
+  gap: 3px;
+  align-content: start;
+  min-width: 0;
+}
+
+.ov-info__section-title {
+  padding-bottom: 3px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.ov-info__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--font-size-sm);
+  line-height: 1.55;
+}
+
+.ov-info__label {
+  flex: none;
+  color: var(--text-muted);
+}
+
+.ov-info__value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: right;
+}

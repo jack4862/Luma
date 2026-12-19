@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "awards": "Won 16 Primetime Emmys. 172 wins & 269 nominations total",
+  "cast": [
+   "Bryan Cranston",
+   "Aaron Paul",
+   "Anna Gunn"
+  ],
+  "country": "United States",
+  "description": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future.",
+  "director": null,
+  "dvdRelease": null,
+  "genre": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "imdbRating": "9.5",
+  "imdb_id": "tt0903747",
+  "name": "Breaking Bad",
+  "popularity": 4.645483333333333,
+  "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+  "released": "2008-01-20T00:00:00.000Z",
+  "runtime": "49 min",
+  "status": "Ended",
+  "tvdb_id": 81189,
+  "type": "series",
+  "writer": [
+   "Vince Gilligan"
+  ],
+  "year": "2008–2013",
+  "background": "https://images.metahub.space/background/medium/tt0903747/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0903747/img",
+  "popularities": {
+   "PXS_TEST": 0,
+   "PXS": 3,
+   "SCM": 6,
+   "EXMD": 1,
+   "ALLIANCE": 0,
+   "EJD": 0,
+   "moviedb": 139.3645,
+   "trakt": 535,
+   "stremio": 4.645483333333333,
+   "stremio_lib": 0
+  },
+  "moviedb_id": 1396,
+  "slug": "series/breaking-bad-0903747",
+  "trailers": [
+   {
+    "source": "VFkjBy2b50Q",
+    "type": "Trailer"
+   }
+  ],
+  "id": "tt0903747",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "releaseInfo": "2008–2013",
+  "videos": [
+   {
+    "id": "tt0903747:1:1",
+    "name": "Pilot",
+    "season": 1,
+    "number": 1,
+    "overview": "When an unassuming high school chemistry teacher discovers he has a rare form of lung cancer, he decides to team up with a former student and create a top of the line crystal meth in a used RV, to provide for his family once he is gone."
+   },
+   {
+    "id": "tt0903747:2:1",
+    "name": "Seven Thirty-Seven",
+    "season": 2,
+    "number": 1,
+    "overview": "Walt and Jesse are reminded of Tuco’s volatile nature, and try to figure a way out of their business partnership. Hank attempts to mend fences between the estranged Marie and Skyler."
+   },
+   {
+    "id": "tt0903747:3:1",
+    "name": "No Mas",
+    "season": 3,
+    "number": 1,
+    "overview": "As Walt copes with the aftermath of the plane crash and Skyler's anger, Jesse comes to a new realization. A new adversary tracks the elusive Heisenberg. Skyler seeks advice on the state of her marriage and confronts Walt."
+   },
+   {
+    "id": "tt0903747:4:1",
+    "name": "Box Cutter",
+    "season": 4,
+    "number": 1,
+    "overview": "Walt and Jesse face the deadly consequences of their actions. Skyler deals with a puzzling disappearance, as Marie struggles to help Hank with his recovery."
+   },
+   {
+    "id": "tt0903747:0:1",
+    "name": "Good Cop Bad Cop",
+    "season": 0,
+    "number": 1,
+    "overview": "Hank and Marie try to spice up their relationship on Valentine's Day."
+   },
+   {
+    "id": "tt0903747:5:1",
+    "name": "Live Free or Die",
+    "season": 5,
+    "number": 1,
+    "overview": "As Walt deals with the aftermath of the Casa Tranquila explosion, Hank works to wrap up his investigation of Gus' empire."
+   }
+  ],
+  "trailerStreams": [
+   {
+    "title": "Breaking Bad",
+    "ytId": "VFkjBy2b50Q"
+   }
+  ],
+  "links": [
+   {
+    "name": "9.5",
+    "category": "imdb",
+    "url": "https://imdb.com/title/tt0903747"
+   },
+   {
+    "name": "Breaking Bad",
+    "category": "share",
+    "url": "https://www.strem.io/s/series/breaking-bad-0903747"
+   },
+   {
+    "name": "Crime",
+    "category": "Genres",
+    "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+   },
+   {
+    "name": "Drama",
+    "category": "Genres",
+    "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+   },
+   {
+    "name": "Thriller",
+    "category": "Genres",
+    "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+   },
+   {
+    "name": "Bryan Cranston",
+    "category": "Cast",
+    "url": "stremio:///search?search=Bryan%20Cranston"
+   },
+   {
+    "name": "Aaron Paul",
+    "category": "Cast",
+    "url": "stremio:///search?search=Aaron%20Paul"
+   },
+   {
+    "name": "Anna Gunn",
+    "category": "Cast",
+    "url": "stremio:///search?search=Anna%20Gunn"
+   },
+   {
+    "name": "Vince Gilligan",
+    "category": "Writers",
+    "url": "stremio:///search?search=Vince%20Gilligan"
+   }
+  ],
+  "behaviorHints": {
+   "defaultVideoId": null,
+   "hasScheduledVideos": true
+  }
+ }
+}

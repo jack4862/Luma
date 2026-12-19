@@ -1,0 +1,266 @@
+/* 主窗口外壳：自绘标题栏 + 侧栏 + 视图容器。 */
+
+.shell {
+  display: grid;
+  grid-template-rows: var(--titlebar-height) minmax(0, 1fr);
+  height: 100%;
+}
+
+/* ── 标题栏 ───────────────────────────────────────────── */
+.titlebar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-2) 0 var(--space-4);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-1);
+}
+
+.titlebar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.titlebar__logo {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-sm);
+  background: var(--ember);
+  color: var(--on-ember);
+  font-family: var(--font-serif);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+}
+
+.titlebar__name {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+}
+
+.titlebar__views {
+  display: flex;
+  gap: var(--space-1);
+  margin-left: var(--space-4);
+}
+
+.titlebar__tab {
+  min-height: var(--hit-min);
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--font-size-base);
+  transition:
+    background-color var(--motion-hover),
+    color var(--motion-hover);
+}
+
+.titlebar__tab:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.titlebar__tab[aria-current='page'] {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.titlebar__spacer {
+  flex: 1;
+  align-self: stretch;
+}
+
+.titlebar__alert {
+  position: relative;
+}
+
+.titlebar__count {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  min-width: 16px;
+  padding: 0 4px;
+  border-radius: var(--radius-pill);
+  background: var(--ember);
+  color: var(--on-ember);
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.titlebar__controls {
+  display: flex;
+}
+
+/* ── 主体 ─────────────────────────────────────────────── */
+.shell__body {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  min-height: 0;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-height: 0;
+  padding: var(--space-4) var(--space-3);
+  border-right: 1px solid var(--border);
+  background: var(--surface-1);
+  overflow-y: auto;
+}
+
+.sidebar__group {
+  display: grid;
+  gap: 2px;
+}
+
+.sidebar__heading {
+  padding: 0 var(--space-3);
+  margin-bottom: var(--space-1);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--text-faint);
+}
+
+.sidebar__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--hit-min);
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--font-size-base);
+  text-align: left;
+  transition:
+    background-color var(--motion-hover),
+    color var(--motion-hover);
+}
+
+.sidebar__item:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.sidebar__item[aria-current='page'] {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.sidebar__item[aria-current='page'] .sidebar__icon {
+  color: var(--ember);
+}
+
+.sidebar__icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+
+.sidebar__label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar__tag {
+  flex: none;
+  color: var(--text-faint);
+  font-size: var(--font-size-xs);
+}
+
+.sidebar__count {
+  flex: none;
+  min-width: 20px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-3);
+  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+  line-height: 20px;
+  text-align: center;
+}
+
+/* 横幅数量不定（0~2 条），用纵向弹性布局分配剩余高度；
+   网格固定两行会让没有横幅时的视图容器落进 auto 行而高度塌成 0。 */
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.main__banners {
+  display: grid;
+  flex: none;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6) 0;
+}
+
+/* 视图保持挂载：隐藏时保留滚动位置与筛选状态。 */
+.views {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.view {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  visibility: hidden;
+}
+
+.view--active {
+  visibility: visible;
+}
+
+/* ── 首屏骨架与恢复页 ─────────────────────────────────── */
+.loading {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-6);
+}
+
+.loading__title {
+  width: min(320px, 60%);
+  height: 40px;
+}
+
+.loading__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: var(--space-4);
+}
+
+.loading__card {
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+}
+
+.recovery {
+  display: grid;
+  gap: var(--space-6);
+  align-content: start;
+  justify-items: center;
+  padding: var(--space-8) var(--space-6);
+  overflow-y: auto;
+}
+
+.recovery__diagnostics {
+  width: min(720px, 100%);
+}

@@ -1,0 +1,274 @@
+{
+  "queried": {
+    "lodash": [
+      "4.17.15"
+    ],
+    "minimist": [
+      "0.0.8"
+    ],
+    "express": [
+      "4.17.0"
+    ],
+    "semver": [
+      "5.7.0"
+    ],
+    "json5": [
+      "0.5.1"
+    ],
+    "ejs": [
+      "3.1.6"
+    ],
+    "node-fetch": [
+      "2.6.0"
+    ]
+  },
+  "advisories": {
+    "lodash": [
+      {
+        "id": 1106913,
+        "url": "https://github.com/advisories/GHSA-35jh-r3h4-6jhm",
+        "title": "Command Injection in lodash",
+        "severity": "high",
+        "vulnerable_versions": "<4.17.21",
+        "cwe": [
+          "CWE-77",
+          "CWE-94"
+        ],
+        "cvss": {
+          "score": 7.2,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      },
+      {
+        "id": 1106920,
+        "url": "https://github.com/advisories/GHSA-p6mc-m468-83gw",
+        "title": "Prototype Pollution in lodash",
+        "severity": "high",
+        "vulnerable_versions": ">=3.7.0 <4.17.19",
+        "cwe": [
+          "CWE-770",
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 7.4,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H"
+        }
+      },
+      {
+        "id": 1108258,
+        "url": "https://github.com/advisories/GHSA-29mw-wpgm-hmr9",
+        "title": "Regular Expression Denial of Service (ReDoS) in lodash",
+        "severity": "moderate",
+        "vulnerable_versions": ">=4.0.0 <4.17.21",
+        "cwe": [
+          "CWE-400",
+          "CWE-1333"
+        ],
+        "cvss": {
+          "score": 5.3,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1115806,
+        "url": "https://github.com/advisories/GHSA-r5fr-rjxr-66jc",
+        "title": "lodash vulnerable to Code Injection via `_.template` imports key names",
+        "severity": "high",
+        "vulnerable_versions": ">=4.0.0 <=4.17.23",
+        "cwe": [
+          "CWE-94"
+        ],
+        "cvss": {
+          "score": 8.1,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      },
+      {
+        "id": 1244531,
+        "url": "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg",
+        "title": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+        "severity": "moderate",
+        "vulnerable_versions": ">=4.0.0 <=4.17.22",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 6.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+        }
+      }
+    ],
+    "minimist": [
+      {
+        "id": 1097677,
+        "url": "https://github.com/advisories/GHSA-xvch-5gv4-984h",
+        "title": "Prototype Pollution in minimist",
+        "severity": "critical",
+        "vulnerable_versions": "<0.2.4",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 9.8,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      },
+      {
+        "id": 1096466,
+        "url": "https://github.com/advisories/GHSA-vh95-rmgr-6w4m",
+        "title": "Prototype Pollution in minimist",
+        "severity": "moderate",
+        "vulnerable_versions": "<0.2.1",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 5.6,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      }
+    ],
+    "express": [
+      {
+        "id": 1100530,
+        "url": "https://github.com/advisories/GHSA-qw6h-vgh9-j6wx",
+        "title": "express vulnerable to XSS via response.redirect()",
+        "severity": "low",
+        "vulnerable_versions": "<4.20.0",
+        "cwe": [
+          "CWE-79"
+        ],
+        "cvss": {
+          "score": 5,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:L"
+        }
+      },
+      {
+        "id": 1111636,
+        "url": "https://github.com/advisories/GHSA-rv95-896h-c2vc",
+        "title": "Express.js Open Redirect in malformed URLs",
+        "severity": "moderate",
+        "vulnerable_versions": "<4.19.2",
+        "cwe": [
+          "CWE-601",
+          "CWE-1286"
+        ],
+        "cvss": {
+          "score": 6.1,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      }
+    ],
+    "semver": [
+      {
+        "id": 1112918,
+        "url": "https://github.com/advisories/GHSA-c2qf-rxjj-qqgw",
+        "title": "semver vulnerable to Regular Expression Denial of Service",
+        "severity": "high",
+        "vulnerable_versions": ">=2.0.0-alpha <5.7.2",
+        "cwe": [
+          "CWE-1333"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1253090,
+        "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+        "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+        "severity": "moderate",
+        "vulnerable_versions": "<5.7.3",
+        "cwe": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 6.2,
+          "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      }
+    ],
+    "json5": [
+      {
+        "id": 1096543,
+        "url": "https://github.com/advisories/GHSA-9c47-m6qq-7p4h",
+        "title": "Prototype Pollution in JSON5 via Parse Method",
+        "severity": "high",
+        "vulnerable_versions": "<1.0.2",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 7.1,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:H"
+        }
+      }
+    ],
+    "ejs": [
+      {
+        "id": 1089270,
+        "url": "https://github.com/advisories/GHSA-phwq-j96m-2c2q",
+        "title": "ejs template injection vulnerability",
+        "severity": "critical",
+        "vulnerable_versions": "<3.1.7",
+        "cwe": [
+          "CWE-74"
+        ],
+        "cvss": {
+          "score": 9.8,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      },
+      {
+        "id": 1098366,
+        "url": "https://github.com/advisories/GHSA-ghr5-ch3p-vcr6",
+        "title": "ejs lacks certain pollution protection",
+        "severity": "moderate",
+        "vulnerable_versions": "<3.1.10",
+        "cwe": [
+          "CWE-693",
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 4,
+          "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      }
+    ],
+    "node-fetch": [
+      {
+        "id": 1098225,
+        "url": "https://github.com/advisories/GHSA-w7rc-rwvf-8q5r",
+        "title": "The `size` option isn't honored after following a redirect in node-fetch",
+        "severity": "low",
+        "vulnerable_versions": ">=2.0.0 <2.6.1",
+        "cwe": [
+          "CWE-20",
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 2.6,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1095073,
+        "url": "https://github.com/advisories/GHSA-r683-j2x4-v87g",
+        "title": "node-fetch forwards secure headers to untrusted sites",
+        "severity": "high",
+        "vulnerable_versions": "<2.6.7",
+        "cwe": [
+          "CWE-173",
+          "CWE-200",
+          "CWE-601"
+        ],
+        "cvss": {
+          "score": 8.8,
+          "vectorString": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      }
+    ]
+  }
+}

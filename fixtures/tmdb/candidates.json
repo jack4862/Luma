@@ -1,0 +1,627 @@
+{
+  "generatedBy": "tools/gen-fixtures.mjs",
+  "candidates": [
+    {
+      "id": 603,
+      "kind": "movie",
+      "title": "The Matrix",
+      "originalTitle": "The Matrix",
+      "year": 1999,
+      "popularity": 85,
+      "seasons": []
+    },
+    {
+      "id": 335984,
+      "kind": "movie",
+      "title": "银翼杀手2049",
+      "originalTitle": "Blade Runner 2049",
+      "year": 2017,
+      "popularity": 70,
+      "seasons": []
+    },
+    {
+      "id": 530915,
+      "kind": "movie",
+      "title": "1917",
+      "originalTitle": "1917",
+      "year": 2019,
+      "popularity": 60,
+      "seasons": []
+    },
+    {
+      "id": 438631,
+      "kind": "movie",
+      "title": "沙丘",
+      "originalTitle": "Dune",
+      "year": 2021,
+      "popularity": 90,
+      "seasons": []
+    },
+    {
+      "id": 157336,
+      "kind": "movie",
+      "title": "星际穿越",
+      "originalTitle": "Interstellar",
+      "year": 2014,
+      "popularity": 88,
+      "seasons": []
+    },
+    {
+      "id": 496243,
+      "kind": "movie",
+      "title": "寄生虫",
+      "originalTitle": "기생충",
+      "year": 2019,
+      "popularity": 82,
+      "seasons": []
+    },
+    {
+      "id": 238,
+      "kind": "movie",
+      "title": "教父",
+      "originalTitle": "The Godfather",
+      "year": 1972,
+      "popularity": 80,
+      "seasons": []
+    },
+    {
+      "id": 27205,
+      "kind": "movie",
+      "title": "盗梦空间",
+      "originalTitle": "Inception",
+      "year": 2010,
+      "popularity": 86,
+      "seasons": []
+    },
+    {
+      "id": 807,
+      "kind": "movie",
+      "title": "七宗罪",
+      "originalTitle": "Se7en",
+      "year": 1995,
+      "popularity": 75,
+      "seasons": []
+    },
+    {
+      "id": 62,
+      "kind": "movie",
+      "title": "2001太空漫游",
+      "originalTitle": "2001: A Space Odyssey",
+      "year": 1968,
+      "popularity": 65,
+      "seasons": []
+    },
+    {
+      "id": 129,
+      "kind": "movie",
+      "title": "千与千寻",
+      "originalTitle": "千と千尋の神隠し",
+      "year": 2001,
+      "popularity": 84,
+      "seasons": []
+    },
+    {
+      "id": 278,
+      "kind": "movie",
+      "title": "肖申克的救赎",
+      "originalTitle": "The Shawshank Redemption",
+      "year": 1994,
+      "popularity": 89,
+      "seasons": []
+    },
+    {
+      "id": 1408,
+      "kind": "movie",
+      "title": "玫瑰人生",
+      "originalTitle": "La Môme",
+      "year": 2007,
+      "popularity": 50,
+      "seasons": []
+    },
+    {
+      "id": 194,
+      "kind": "movie",
+      "title": "天使爱美丽",
+      "originalTitle": "Le Fabuleux Destin d'Amélie Poulain",
+      "year": 2001,
+      "popularity": 68,
+      "seasons": []
+    },
+    {
+      "id": 389,
+      "kind": "movie",
+      "title": "十二怒汉",
+      "originalTitle": "12 Angry Men",
+      "year": 1957,
+      "popularity": 62,
+      "seasons": []
+    },
+    {
+      "id": 20453,
+      "kind": "movie",
+      "title": "三傻大闹宝莱坞",
+      "originalTitle": "3 Idiots",
+      "year": 2009,
+      "popularity": 70,
+      "seasons": []
+    },
+    {
+      "id": 120,
+      "kind": "movie",
+      "title": "指环王：护戒使者",
+      "originalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "popularity": 83,
+      "seasons": []
+    },
+    {
+      "id": 299534,
+      "kind": "movie",
+      "title": "复仇者联盟4：终局之战",
+      "originalTitle": "Avengers: Endgame",
+      "year": 2019,
+      "popularity": 95,
+      "seasons": []
+    },
+    {
+      "id": 324857,
+      "kind": "movie",
+      "title": "蜘蛛侠：平行宇宙",
+      "originalTitle": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "popularity": 78,
+      "seasons": []
+    },
+    {
+      "id": 64688,
+      "kind": "movie",
+      "title": "龙虎少年队",
+      "originalTitle": "21 Jump Street",
+      "year": 2012,
+      "popularity": 64,
+      "seasons": []
+    },
+    {
+      "id": 1824,
+      "kind": "movie",
+      "title": "初恋50次",
+      "originalTitle": "50 First Dates",
+      "year": 2004,
+      "popularity": 66,
+      "seasons": []
+    },
+    {
+      "id": 65,
+      "kind": "movie",
+      "title": "8英里",
+      "originalTitle": "8 Mile",
+      "year": 2002,
+      "popularity": 67,
+      "seasons": []
+    },
+    {
+      "id": 8439,
+      "kind": "movie",
+      "title": "2046",
+      "originalTitle": "2046",
+      "year": 2004,
+      "popularity": 48,
+      "seasons": []
+    },
+    {
+      "id": 535167,
+      "kind": "movie",
+      "title": "流浪地球",
+      "originalTitle": "流浪地球",
+      "year": 2019,
+      "popularity": 72,
+      "seasons": []
+    },
+    {
+      "id": 372058,
+      "kind": "movie",
+      "title": "你的名字。",
+      "originalTitle": "君の名は。",
+      "year": 2016,
+      "popularity": 81,
+      "seasons": []
+    },
+    {
+      "id": 203696,
+      "kind": "movie",
+      "title": "让子弹飞",
+      "originalTitle": "让子弹飞",
+      "year": 2010,
+      "popularity": 63,
+      "seasons": []
+    },
+    {
+      "id": 10775,
+      "kind": "movie",
+      "title": "无间道",
+      "originalTitle": "無間道",
+      "year": 2002,
+      "popularity": 61,
+      "seasons": []
+    },
+    {
+      "id": 146,
+      "kind": "movie",
+      "title": "卧虎藏龙",
+      "originalTitle": "Crouching Tiger, Hidden Dragon",
+      "year": 2000,
+      "popularity": 64,
+      "seasons": []
+    },
+    {
+      "id": 615453,
+      "kind": "movie",
+      "title": "哪吒之魔童降世",
+      "originalTitle": "哪吒之魔童降世",
+      "year": 2019,
+      "popularity": 69,
+      "seasons": []
+    },
+    {
+      "id": 10997,
+      "kind": "movie",
+      "title": "霸王别姬",
+      "originalTitle": "霸王别姬",
+      "year": 1993,
+      "popularity": 66,
+      "seasons": []
+    },
+    {
+      "id": 13310,
+      "kind": "movie",
+      "title": "大话西游之月光宝盒",
+      "originalTitle": "西遊記第壹佰零壹回之月光寶盒",
+      "year": 1995,
+      "popularity": 55,
+      "seasons": []
+    },
+    {
+      "id": 2133,
+      "kind": "movie",
+      "title": "疯狂的石头",
+      "originalTitle": "疯狂的石头",
+      "year": 2006,
+      "popularity": 45,
+      "seasons": []
+    },
+    {
+      "id": 842675,
+      "kind": "movie",
+      "title": "流浪地球2",
+      "originalTitle": "流浪地球2",
+      "year": 2023,
+      "popularity": 74,
+      "seasons": []
+    },
+    {
+      "id": 758866,
+      "kind": "movie",
+      "title": "长津湖",
+      "originalTitle": "长津湖",
+      "year": 2021,
+      "popularity": 71,
+      "seasons": []
+    },
+    {
+      "id": 1396,
+      "kind": "series",
+      "title": "绝命毒师",
+      "originalTitle": "Breaking Bad",
+      "year": 2008,
+      "popularity": 92,
+      "seasons": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 1399,
+      "kind": "series",
+      "title": "权力的游戏",
+      "originalTitle": "Game of Thrones",
+      "year": 2011,
+      "popularity": 96,
+      "seasons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": 1668,
+      "kind": "series",
+      "title": "老友记",
+      "originalTitle": "Friends",
+      "year": 1994,
+      "popularity": 88,
+      "seasons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": 2316,
+      "kind": "series",
+      "title": "办公室（美版）",
+      "originalTitle": "The Office",
+      "year": 2005,
+      "popularity": 84,
+      "seasons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": 19885,
+      "kind": "series",
+      "title": "神探夏洛克",
+      "originalTitle": "Sherlock",
+      "year": 2010,
+      "popularity": 83,
+      "seasons": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 87108,
+      "kind": "series",
+      "title": "切尔诺贝利",
+      "originalTitle": "Chernobyl",
+      "year": 2019,
+      "popularity": 79,
+      "seasons": [
+        1
+      ]
+    },
+    {
+      "id": 66732,
+      "kind": "series",
+      "title": "怪奇物语",
+      "originalTitle": "Stranger Things",
+      "year": 2016,
+      "popularity": 91,
+      "seasons": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 693134,
+      "kind": "movie",
+      "title": "沙丘2",
+      "originalTitle": "Dune: Part Two",
+      "year": 2024,
+      "popularity": 93,
+      "seasons": []
+    },
+    {
+      "id": 841,
+      "kind": "movie",
+      "title": "沙丘",
+      "originalTitle": "Dune",
+      "year": 1984,
+      "popularity": 40,
+      "seasons": []
+    },
+    {
+      "id": 604,
+      "kind": "movie",
+      "title": "黑客帝国2：重装上阵",
+      "originalTitle": "The Matrix Reloaded",
+      "year": 2003,
+      "popularity": 72,
+      "seasons": []
+    },
+    {
+      "id": 605,
+      "kind": "movie",
+      "title": "黑客帝国3：矩阵革命",
+      "originalTitle": "The Matrix Revolutions",
+      "year": 2003,
+      "popularity": 70,
+      "seasons": []
+    },
+    {
+      "id": 3359840,
+      "kind": "movie",
+      "title": "银翼杀手",
+      "originalTitle": "Blade Runner",
+      "year": 1982,
+      "popularity": 76,
+      "seasons": []
+    },
+    {
+      "id": 1573360,
+      "kind": "movie",
+      "title": "星际穿越：幕后",
+      "originalTitle": "Interstellar: Behind the Scenes",
+      "year": 2015,
+      "popularity": 10,
+      "seasons": []
+    },
+    {
+      "id": 13960,
+      "kind": "series",
+      "title": "绝命毒师：制毒之道",
+      "originalTitle": "Breaking Bad: Original Minisodes",
+      "year": 2009,
+      "popularity": 20,
+      "seasons": [
+        1
+      ]
+    },
+    {
+      "id": 13990,
+      "kind": "series",
+      "title": "风骚律师",
+      "originalTitle": "Better Call Saul",
+      "year": 2015,
+      "popularity": 85,
+      "seasons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 94997,
+      "kind": "series",
+      "title": "龙之家族",
+      "originalTitle": "House of the Dragon",
+      "year": 2022,
+      "popularity": 87,
+      "seasons": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 100088,
+      "kind": "series",
+      "title": "最后生还者",
+      "originalTitle": "The Last of Us",
+      "year": 2023,
+      "popularity": 89,
+      "seasons": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 113962,
+      "kind": "series",
+      "title": "白莲花度假村",
+      "originalTitle": "The White Lotus",
+      "year": 2021,
+      "popularity": 80,
+      "seasons": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 93405,
+      "kind": "series",
+      "title": "鱿鱼游戏",
+      "originalTitle": "오징어 게임",
+      "year": 2021,
+      "popularity": 94,
+      "seasons": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 83867,
+      "kind": "series",
+      "title": "曼达洛人",
+      "originalTitle": "The Mandalorian",
+      "year": 2019,
+      "popularity": 86,
+      "seasons": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 136315,
+      "kind": "series",
+      "title": "熊家餐厅",
+      "originalTitle": "The Bear",
+      "year": 2022,
+      "popularity": 77,
+      "seasons": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 66570,
+      "kind": "series",
+      "title": "怪奇物语：幕后",
+      "originalTitle": "Stranger Things: Beyond Stranger Things",
+      "year": 2017,
+      "popularity": 15,
+      "seasons": [
+        1
+      ]
+    },
+    {
+      "id": 3720580,
+      "kind": "movie",
+      "title": "你的名字。",
+      "originalTitle": "Your Name.",
+      "year": 2016,
+      "popularity": 30,
+      "seasons": []
+    },
+    {
+      "id": 5351670,
+      "kind": "movie",
+      "title": "流浪地球",
+      "originalTitle": "The Wandering Earth",
+      "year": 2019,
+      "popularity": 35,
+      "seasons": []
+    },
+    {
+      "id": 999999,
+      "kind": "movie",
+      "title": "无名电影",
+      "originalTitle": "Untitled Film",
+      "year": 2020,
+      "popularity": 5,
+      "seasons": []
+    },
+    {
+      "id": 999998,
+      "kind": "series",
+      "title": "无名剧集",
+      "originalTitle": "Untitled Series",
+      "year": 2020,
+      "popularity": 5,
+      "seasons": [
+        1
+      ]
+    }
+  ]
+}

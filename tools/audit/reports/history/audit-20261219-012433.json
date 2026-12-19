@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-18T17:24:32Z",
+  "repo": ".",
+  "mode": "offline",
+  "failOn": "low",
+  "passed": true,
+  "vulnerabilityPass": true,
+  "coverageOk": true,
+  "coverageIssues": [],
+  "maxSnapshotAgeDays": 14,
+  "stale": false,
+  "ecosystems": [
+    {
+      "ecosystem": "crates.io",
+      "packages": 517,
+      "findings": [],
+      "informational": [
+        {
+          "ecosystem": "crates.io",
+          "package": "paste",
+          "version": "1.0.15",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "id": "RUSTSEC-2024-0436",
+          "title": "paste - no longer maintained",
+          "url": "https://github.com/dtolnay/paste",
+          "aliases": [],
+          "cvss": null,
+          "cvss_score": null,
+          "severity": "informational",
+          "informational_type": "unmaintained",
+          "categories": [],
+          "patched": [],
+          "unaffected": [],
+          "date": "2024-10-07",
+          "file": "crates/paste/RUSTSEC-2024-0436.md"
+        }
+      ],
+      "coverage": {
+        "advisory_count": 1642,
+        "snapshot": {
+          "source": "https://codeload.github.com/RustSec/advisory-db/tar.gz/refs/heads/main",
+          "commit": "d1dd20eee77ca1ca60ed63d7bc9c0d1db691e284",
+          "fetchedAt": "2026-12-18T17:24:23Z",
+          "archiveSha256": "a37a0aaa275eb6a3af85d6f57c0f3899061fdcd30b9285776a6c720aeb7efeca",
+          "advisoryCount": 1642
+        },
+        "platform": "windows/x86_64",
+        "platform_skipped": 3,
+        "withdrawn_skipped": 14,
+        "snapshot_age_days": 0
+      },
+      "summary": {
+        "total": 0,
+        "critical": 0,
+        "high": 0,
+        "moderate": 0,
+        "low": 0,
+        "unknown": 0,
+        "none": 0
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "packages": 103,
+      "prod_packages": 9,
+      "dev_packages": 94,
+      "findings": [],
+      "informational": [],
+      "coverage": {
+        "snapshot_generated_at": "2026-12-18T17:24:24Z",
+        "snapshot_source": "https://registry.npmjs.org/-/npm/v1/security/advisories/bulk",
+        "lock_sha256": "4b996b876bc8a3021ecb3688a20210c0ac18c8ef774237e375ce01fcca00846a",
+        "snapshot_lock_sha256": "4b996b876bc8a3021ecb3688a20210c0ac18c8ef774237e375ce01fcca00846a",
+        "lock_matches_snapshot": true,
+        "queried_packages": 103,
+        "queried_versions": 103,
+        "coverage_gaps": [],
+        "unparsed_ranges": [],
+        "snapshot_age_days": 0
+      },
+      "summary": {
+        "total": 0,
+        "critical": 0,
+        "high": 0,
+        "moderate": 0,
+        "low": 0,
+        "unknown": 0,
+        "none": 0
+      }
+    }
+  ],
+  "findings": [],
+  "informational": [
+    {
+      "ecosystem": "crates.io",
+      "package": "paste",
+      "version": "1.0.15",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "id": "RUSTSEC-2024-0436",
+      "title": "paste - no longer maintained",
+      "url": "https://github.com/dtolnay/paste",
+      "aliases": [],
+      "cvss": null,
+      "cvss_score": null,
+      "severity": "informational",
+      "informational_type": "unmaintained",
+      "categories": [],
+      "patched": [],
+      "unaffected": [],
+      "date": "2024-10-07",
+      "file": "crates/paste/RUSTSEC-2024-0436.md"
+    }
+  ],
+  "summary": {
+    "total": 0,
+    "critical": 0,
+    "high": 0,
+    "moderate": 0,
+    "low": 0,
+    "unknown": 0,
+    "none": 0
+  }
+}

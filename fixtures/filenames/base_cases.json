@@ -1,0 +1,514 @@
+{
+  "note": "黄金文件名语料（手写基线）。tools/gen-fixtures.mjs 会按标签组合与分隔符展开为 fixtures/filenames/golden.json（≥300 条），并生成 fixtures/tmdb/candidates.json 作为离线匹配评测候选池。",
+  "cases": [
+    {
+      "id": "movie-matrix",
+      "bare": "The.Matrix.1999",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "The Matrix", "year": 1999, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 603, "kind": "movie", "title": "The Matrix", "originalTitle": "The Matrix", "year": 1999, "popularity": 85, "seasons": [] }
+    },
+    {
+      "id": "movie-blade-runner-2049",
+      "bare": "Blade.Runner.2049.2017",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Blade Runner 2049", "year": 2017, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 335984, "kind": "movie", "title": "银翼杀手2049", "originalTitle": "Blade Runner 2049", "year": 2017, "popularity": 70, "seasons": [] }
+    },
+    {
+      "id": "movie-1917",
+      "bare": "1917.2019",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "1917", "year": 2019, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 530915, "kind": "movie", "title": "1917", "originalTitle": "1917", "year": 2019, "popularity": 60, "seasons": [] }
+    },
+    {
+      "id": "movie-dune",
+      "bare": "Dune.2021",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Dune", "year": 2021, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 438631, "kind": "movie", "title": "沙丘", "originalTitle": "Dune", "year": 2021, "popularity": 90, "seasons": [] }
+    },
+    {
+      "id": "movie-interstellar",
+      "bare": "Interstellar.2014",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Interstellar", "year": 2014, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 157336, "kind": "movie", "title": "星际穿越", "originalTitle": "Interstellar", "year": 2014, "popularity": 88, "seasons": [] }
+    },
+    {
+      "id": "movie-parasite",
+      "bare": "Parasite.2019.KOREAN",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Parasite", "year": 2019, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 496243, "kind": "movie", "title": "寄生虫", "originalTitle": "기생충", "year": 2019, "popularity": 82, "seasons": [] }
+    },
+    {
+      "id": "movie-godfather",
+      "bare": "The.Godfather.1972.REMASTERED",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "The Godfather", "year": 1972, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 238, "kind": "movie", "title": "教父", "originalTitle": "The Godfather", "year": 1972, "popularity": 80, "seasons": [] }
+    },
+    {
+      "id": "movie-inception",
+      "bare": "Inception.2010",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Inception", "year": 2010, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 27205, "kind": "movie", "title": "盗梦空间", "originalTitle": "Inception", "year": 2010, "popularity": 86, "seasons": [] }
+    },
+    {
+      "id": "movie-se7en",
+      "bare": "Se7en.1995",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Se7en", "year": 1995, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 807, "kind": "movie", "title": "七宗罪", "originalTitle": "Se7en", "year": 1995, "popularity": 75, "seasons": [] }
+    },
+    {
+      "id": "movie-2001",
+      "bare": "2001.A.Space.Odyssey.1968",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "2001 A Space Odyssey", "year": 1968, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 62, "kind": "movie", "title": "2001太空漫游", "originalTitle": "2001: A Space Odyssey", "year": 1968, "popularity": 65, "seasons": [] }
+    },
+    {
+      "id": "movie-spirited-away",
+      "bare": "Spirited.Away.2001.JAPANESE",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Spirited Away", "year": 2001, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 129, "kind": "movie", "title": "千与千寻", "originalTitle": "千と千尋の神隠し", "year": 2001, "popularity": 84, "seasons": [] }
+    },
+    {
+      "id": "movie-shawshank",
+      "bare": "The.Shawshank.Redemption.1994",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "The Shawshank Redemption", "year": 1994, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 278, "kind": "movie", "title": "肖申克的救赎", "originalTitle": "The Shawshank Redemption", "year": 1994, "popularity": 89, "seasons": [] }
+    },
+    {
+      "id": "movie-la-vie-en-rose",
+      "bare": "La.Vie.En.Rose.2007.FRENCH",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "La Vie En Rose", "year": 2007, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 1408, "kind": "movie", "title": "玫瑰人生", "originalTitle": "La Môme", "year": 2007, "popularity": 50, "seasons": [] }
+    },
+    {
+      "id": "movie-amelie",
+      "bare": "Amelie.2001.FRENCH",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Amelie", "year": 2001, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 194, "kind": "movie", "title": "天使爱美丽", "originalTitle": "Le Fabuleux Destin d'Amélie Poulain", "year": 2001, "popularity": 68, "seasons": [] }
+    },
+    {
+      "id": "movie-12-angry-men",
+      "bare": "12.Angry.Men.1957",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "12 Angry Men", "year": 1957, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 389, "kind": "movie", "title": "十二怒汉", "originalTitle": "12 Angry Men", "year": 1957, "popularity": 62, "seasons": [] }
+    },
+    {
+      "id": "movie-3-idiots",
+      "bare": "3.Idiots.2009.HINDI",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "3 Idiots", "year": 2009, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 20453, "kind": "movie", "title": "三傻大闹宝莱坞", "originalTitle": "3 Idiots", "year": 2009, "popularity": 70, "seasons": [] }
+    },
+    {
+      "id": "movie-lotr-fellowship",
+      "bare": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "The Lord of the Rings The Fellowship of the Ring", "year": 2001, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 120, "kind": "movie", "title": "指环王：护戒使者", "originalTitle": "The Lord of the Rings: The Fellowship of the Ring", "year": 2001, "popularity": 83, "seasons": [] }
+    },
+    {
+      "id": "movie-endgame",
+      "bare": "Avengers.Endgame.2019",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Avengers Endgame", "year": 2019, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 299534, "kind": "movie", "title": "复仇者联盟4：终局之战", "originalTitle": "Avengers: Endgame", "year": 2019, "popularity": 95, "seasons": [] }
+    },
+    {
+      "id": "movie-spiderverse",
+      "bare": "Spider-Man.Into.the.Spider-Verse.2018",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Spider Man Into the Spider Verse", "year": 2018, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 324857, "kind": "movie", "title": "蜘蛛侠：平行宇宙", "originalTitle": "Spider-Man: Into the Spider-Verse", "year": 2018, "popularity": 78, "seasons": [] }
+    },
+    {
+      "id": "movie-21-jump-street",
+      "bare": "21.Jump.Street.2012",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "21 Jump Street", "year": 2012, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 64688, "kind": "movie", "title": "龙虎少年队", "originalTitle": "21 Jump Street", "year": 2012, "popularity": 64, "seasons": [] }
+    },
+    {
+      "id": "movie-50-first-dates",
+      "bare": "50.First.Dates.2004",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "50 First Dates", "year": 2004, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 1824, "kind": "movie", "title": "初恋50次", "originalTitle": "50 First Dates", "year": 2004, "popularity": 66, "seasons": [] }
+    },
+    {
+      "id": "movie-8-mile",
+      "bare": "8.Mile.2002",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "8 Mile", "year": 2002, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 65, "kind": "movie", "title": "8英里", "originalTitle": "8 Mile", "year": 2002, "popularity": 67, "seasons": [] }
+    },
+    {
+      "id": "movie-2046",
+      "bare": "2046.2004",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "2046", "year": 2004, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 8439, "kind": "movie", "title": "2046", "originalTitle": "2046", "year": 2004, "popularity": 48, "seasons": [] }
+    },
+    {
+      "id": "movie-wandering-earth",
+      "bare": "流浪地球.2019",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "流浪地球", "year": 2019, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 535167, "kind": "movie", "title": "流浪地球", "originalTitle": "流浪地球", "year": 2019, "popularity": 72, "seasons": [] }
+    },
+    {
+      "id": "movie-your-name",
+      "bare": "你的名字.2016",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "你的名字", "year": 2016, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 372058, "kind": "movie", "title": "你的名字。", "originalTitle": "君の名は。", "year": 2016, "popularity": 81, "seasons": [] }
+    },
+    {
+      "id": "movie-let-bullets-fly",
+      "bare": "让子弹飞.2010",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "让子弹飞", "year": 2010, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 203696, "kind": "movie", "title": "让子弹飞", "originalTitle": "让子弹飞", "year": 2010, "popularity": 63, "seasons": [] }
+    },
+    {
+      "id": "movie-infernal-affairs",
+      "bare": "无间道.2002",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "无间道", "year": 2002, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 10775, "kind": "movie", "title": "无间道", "originalTitle": "無間道", "year": 2002, "popularity": 61, "seasons": [] }
+    },
+    {
+      "id": "movie-crouching-tiger",
+      "bare": "卧虎藏龙.2000",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "卧虎藏龙", "year": 2000, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 146, "kind": "movie", "title": "卧虎藏龙", "originalTitle": "Crouching Tiger, Hidden Dragon", "year": 2000, "popularity": 64, "seasons": [] }
+    },
+    {
+      "id": "movie-nezha",
+      "bare": "哪吒之魔童降世.2019",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "哪吒之魔童降世", "year": 2019, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 615453, "kind": "movie", "title": "哪吒之魔童降世", "originalTitle": "哪吒之魔童降世", "year": 2019, "popularity": 69, "seasons": [] }
+    },
+    {
+      "id": "movie-farewell-concubine",
+      "bare": "霸王别姬.1993",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "霸王别姬", "year": 1993, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 10997, "kind": "movie", "title": "霸王别姬", "originalTitle": "霸王别姬", "year": 1993, "popularity": 66, "seasons": [] }
+    },
+    {
+      "id": "movie-chinese-odyssey",
+      "bare": "大话西游之月光宝盒.1995",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "大话西游之月光宝盒", "year": 1995, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 13310, "kind": "movie", "title": "大话西游之月光宝盒", "originalTitle": "西遊記第壹佰零壹回之月光寶盒", "year": 1995, "popularity": 55, "seasons": [] }
+    },
+    {
+      "id": "movie-crazy-stone",
+      "bare": "疯狂的石头.2006",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "疯狂的石头", "year": 2006, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 2133, "kind": "movie", "title": "疯狂的石头", "originalTitle": "疯狂的石头", "year": 2006, "popularity": 45, "seasons": [] }
+    },
+    {
+      "id": "movie-wandering-earth-2",
+      "bare": "流浪地球2.2023",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "流浪地球2", "year": 2023, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 842675, "kind": "movie", "title": "流浪地球2", "originalTitle": "流浪地球2", "year": 2023, "popularity": 74, "seasons": [] }
+    },
+    {
+      "id": "movie-battle-lake",
+      "bare": "长津湖.2021",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "长津湖", "year": 2021, "season": null, "episode": null, "isSeries": false },
+      "tmdb": { "id": 758866, "kind": "movie", "title": "长津湖", "originalTitle": "长津湖", "year": 2021, "popularity": 71, "seasons": [] }
+    },
+    {
+      "id": "series-breaking-bad-s01e01",
+      "bare": "Breaking.Bad.S01E01.2008",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Breaking Bad", "year": 2008, "season": 1, "episode": 1, "isSeries": true },
+      "tmdb": { "id": 1396, "kind": "series", "title": "绝命毒师", "originalTitle": "Breaking Bad", "year": 2008, "popularity": 92, "seasons": [1, 2, 3, 4, 5] }
+    },
+    {
+      "id": "series-breaking-bad-double",
+      "bare": "Breaking.Bad.S01E01-E02",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Breaking Bad", "year": null, "season": 1, "episode": 1, "isSeries": true },
+      "tmdb": { "id": 1396, "kind": "series", "title": "绝命毒师", "originalTitle": "Breaking Bad", "year": 2008, "popularity": 92, "seasons": [1, 2, 3, 4, 5] }
+    },
+    {
+      "id": "series-got-s08e06",
+      "bare": "Game.of.Thrones.S08E06",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Game of Thrones", "year": null, "season": 8, "episode": 6, "isSeries": true },
+      "tmdb": { "id": 1399, "kind": "series", "title": "权力的游戏", "originalTitle": "Game of Thrones", "year": 2011, "popularity": 96, "seasons": [1, 2, 3, 4, 5, 6, 7, 8] }
+    },
+    {
+      "id": "series-friends-s01e05",
+      "bare": "Friends.S01E05",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Friends", "year": null, "season": 1, "episode": 5, "isSeries": true },
+      "tmdb": { "id": 1668, "kind": "series", "title": "老友记", "originalTitle": "Friends", "year": 1994, "popularity": 88, "seasons": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }
+    },
+    {
+      "id": "series-office-us-s02e03",
+      "bare": "The.Office.US.S02E03",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "The Office US", "year": null, "season": 2, "episode": 3, "isSeries": true },
+      "tmdb": { "id": 2316, "kind": "series", "title": "办公室（美版）", "originalTitle": "The Office", "year": 2005, "popularity": 84, "seasons": [1, 2, 3, 4, 5, 6, 7, 8, 9] }
+    },
+    {
+      "id": "series-sherlock-s01e01",
+      "bare": "Sherlock.S01E01",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Sherlock", "year": null, "season": 1, "episode": 1, "isSeries": true },
+      "tmdb": { "id": 19885, "kind": "series", "title": "神探夏洛克", "originalTitle": "Sherlock", "year": 2010, "popularity": 83, "seasons": [1, 2, 3, 4] }
+    },
+    {
+      "id": "series-chernobyl-s01e01",
+      "bare": "Chernobyl.S01E01",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Chernobyl", "year": null, "season": 1, "episode": 1, "isSeries": true },
+      "tmdb": { "id": 87108, "kind": "series", "title": "切尔诺贝利", "originalTitle": "Chernobyl", "year": 2019, "popularity": 79, "seasons": [1] }
+    },
+    {
+      "id": "series-stranger-things-s04e01",
+      "bare": "Stranger.Things.S04E01",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Stranger Things", "year": null, "season": 4, "episode": 1, "isSeries": true },
+      "tmdb": { "id": 66732, "kind": "series", "title": "怪奇物语", "originalTitle": "Stranger Things", "year": 2016, "popularity": 91, "seasons": [1, 2, 3, 4] }
+    },
+    {
+      "id": "series-x-marker",
+      "bare": "Show.Name.1x02",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Show Name", "year": null, "season": 1, "episode": 2, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-season-episode-words",
+      "bare": "Show.Name.Season.1.Episode.5",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Show Name", "year": null, "season": 1, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-s01-e05",
+      "bare": "Show.Name.S01.E05",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Show Name", "year": null, "season": 1, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-absolute-ep",
+      "bare": "Show.Name.EP05",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Show Name", "year": null, "season": null, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-absolute-e",
+      "bare": "Show.Name.E05",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Show Name", "year": null, "season": null, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-cn-season-episode",
+      "bare": "剧集名.第2季.第08集",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "剧集名", "year": null, "season": 2, "episode": 8, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-cn-episode",
+      "bare": "剧集名.第08集",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "剧集名", "year": null, "season": null, "episode": 8, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-cn-name-s01e05",
+      "bare": "剧集名.S01E05",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "剧集名", "year": null, "season": 1, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-bare-episode-season-dir",
+      "bare": "Show Name - 05 - Title",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": { "title": "Show Name", "year": null, "season": 1, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-bare-episode-cn-dir",
+      "bare": "剧集名 - 05",
+      "parent": "第一季",
+      "grandparent": "剧集名",
+      "expect": { "title": "剧集名", "year": null, "season": 1, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-specials-dir",
+      "bare": "Show Name - 01",
+      "parent": "Specials",
+      "grandparent": "Show Name",
+      "expect": { "title": "Show Name", "year": null, "season": 0, "episode": 1, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-title-from-dir",
+      "bare": "S01E05",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": { "title": "Show Name", "year": null, "season": 1, "episode": 5, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "series-marker-in-group-trap",
+      "bare": "Show.Name.x264-S01E05GRP",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Show Name", "year": null, "season": null, "episode": null, "isSeries": false },
+      "tmdb": null
+    },
+    {
+      "id": "trap-year-not-episode",
+      "bare": "Movie.Title.2019",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": { "title": "Movie Title", "year": 2019, "season": null, "episode": null, "isSeries": false },
+      "tmdb": null
+    },
+    {
+      "id": "trap-year-after-resolution",
+      "bare": "The.Movie.1080p.2019",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "The Movie", "year": 2019, "season": null, "episode": null, "isSeries": false },
+      "tmdb": null
+    },
+    {
+      "id": "trap-only-year-title",
+      "bare": "1917",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "1917", "year": null, "season": null, "episode": null, "isSeries": false },
+      "tmdb": null
+    },
+    {
+      "id": "trap-resolution-only",
+      "bare": "2160p",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "2160p", "year": null, "season": null, "episode": null, "isSeries": false },
+      "tmdb": null
+    },
+    {
+      "id": "trap-web-in-title",
+      "bare": "Web.of.Lies.S01E01",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Web of Lies", "year": null, "season": 1, "episode": 1, "isSeries": true },
+      "tmdb": null
+    },
+    {
+      "id": "trap-no-year-movie",
+      "bare": "Movie.Title",
+      "parent": null,
+      "grandparent": null,
+      "expect": { "title": "Movie Title", "year": null, "season": null, "episode": null, "isSeries": false },
+      "tmdb": null
+    }
+  ],
+  "distractors": [
+    { "id": 693134, "kind": "movie", "title": "沙丘2", "originalTitle": "Dune: Part Two", "year": 2024, "popularity": 93, "seasons": [] },
+    { "id": 841, "kind": "movie", "title": "沙丘", "originalTitle": "Dune", "year": 1984, "popularity": 40, "seasons": [] },
+    { "id": 604, "kind": "movie", "title": "黑客帝国2：重装上阵", "originalTitle": "The Matrix Reloaded", "year": 2003, "popularity": 72, "seasons": [] },
+    { "id": 605, "kind": "movie", "title": "黑客帝国3：矩阵革命", "originalTitle": "The Matrix Revolutions", "year": 2003, "popularity": 70, "seasons": [] },
+    { "id": 3359840, "kind": "movie", "title": "银翼杀手", "originalTitle": "Blade Runner", "year": 1982, "popularity": 76, "seasons": [] },
+    { "id": 1573360, "kind": "movie", "title": "星际穿越：幕后", "originalTitle": "Interstellar: Behind the Scenes", "year": 2015, "popularity": 10, "seasons": [] },
+    { "id": 13960, "kind": "series", "title": "绝命毒师：制毒之道", "originalTitle": "Breaking Bad: Original Minisodes", "year": 2009, "popularity": 20, "seasons": [1] },
+    { "id": 13990, "kind": "series", "title": "风骚律师", "originalTitle": "Better Call Saul", "year": 2015, "popularity": 85, "seasons": [1, 2, 3, 4, 5, 6] },
+    { "id": 94997, "kind": "series", "title": "龙之家族", "originalTitle": "House of the Dragon", "year": 2022, "popularity": 87, "seasons": [1, 2] },
+    { "id": 100088, "kind": "series", "title": "最后生还者", "originalTitle": "The Last of Us", "year": 2023, "popularity": 89, "seasons": [1, 2] },
+    { "id": 113962, "kind": "series", "title": "白莲花度假村", "originalTitle": "The White Lotus", "year": 2021, "popularity": 80, "seasons": [1, 2, 3] },
+    { "id": 93405, "kind": "series", "title": "鱿鱼游戏", "originalTitle": "오징어 게임", "year": 2021, "popularity": 94, "seasons": [1, 2] },
+    { "id": 83867, "kind": "series", "title": "曼达洛人", "originalTitle": "The Mandalorian", "year": 2019, "popularity": 86, "seasons": [1, 2, 3] },
+    { "id": 136315, "kind": "series", "title": "熊家餐厅", "originalTitle": "The Bear", "year": 2022, "popularity": 77, "seasons": [1, 2, 3] },
+    { "id": 66570, "kind": "series", "title": "怪奇物语：幕后", "originalTitle": "Stranger Things: Beyond Stranger Things", "year": 2017, "popularity": 15, "seasons": [1] },
+    { "id": 3720580, "kind": "movie", "title": "你的名字。", "originalTitle": "Your Name.", "year": 2016, "popularity": 30, "seasons": [] },
+    { "id": 5351670, "kind": "movie", "title": "流浪地球", "originalTitle": "The Wandering Earth", "year": 2019, "popularity": 35, "seasons": [] },
+    { "id": 999999, "kind": "movie", "title": "无名电影", "originalTitle": "Untitled Film", "year": 2020, "popularity": 5, "seasons": [] },
+    { "id": 999998, "kind": "series", "title": "无名剧集", "originalTitle": "Untitled Series", "year": 2020, "popularity": 5, "seasons": [1] }
+  ]
+}

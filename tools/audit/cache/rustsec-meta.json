@@ -1,0 +1,7 @@
+{
+  "source": "https://codeload.github.com/RustSec/advisory-db/tar.gz/refs/heads/main",
+  "commit": "d1dd20eee77ca1ca60ed63d7bc9c0d1db691e284",
+  "fetchedAt": "2026-12-18T17:24:23Z",
+  "archiveSha256": "a37a0aaa275eb6a3af85d6f57c0f3899061fdcd30b9285776a6c720aeb7efeca",
+  "advisoryCount": 1642
+}

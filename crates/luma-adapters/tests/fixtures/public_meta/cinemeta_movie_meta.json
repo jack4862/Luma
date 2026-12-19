@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "awards": "Won 4 Oscars. 42 wins & 52 nominations total",
+  "cast": [
+   "Keanu Reeves",
+   "Laurence Fishburne",
+   "Carrie-Anne Moss"
+  ],
+  "country": "United States",
+  "description": "A computer hacker discovers that his life is nothing more than an elaborate simulation run by an evil AI.",
+  "director": [
+   "Lana Wachowski",
+   "Lilly Wachowski"
+  ],
+  "dvdRelease": "2009-01-01T00:00:00.000Z",
+  "genre": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "imdbRating": "8.7",
+  "imdb_id": "tt0133093",
+  "moviedb_id": 603,
+  "name": "The Matrix",
+  "popularity": 1.54153,
+  "poster": "https://images.metahub.space/poster/small/tt0133093/img",
+  "released": "1999-03-31T00:00:00.000Z",
+  "runtime": "136 min",
+  "trailers": [
+   {
+    "source": "FVI84Dfx2-I",
+    "type": "Trailer"
+   },
+   {
+    "source": "d0XTFAMmhrE",
+    "type": "Trailer"
+   },
+   {
+    "source": "nUEQNVV3Gfs",
+    "type": "Trailer"
+   },
+   {
+    "source": "L0fw0WzFaBM",
+    "type": "Trailer"
+   }
+  ],
+  "type": "movie",
+  "writer": [
+   "Lilly Wachowski",
+   "Lana Wachowski"
+  ],
+  "year": "1999",
+  "background": "https://images.metahub.space/background/medium/tt0133093/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0133093/img",
+  "popularities": {
+   "moviedb": 46.2459,
+   "stremio": 1.54153,
+   "trakt": 78,
+   "stremio_lib": 0
+  },
+  "slug": "movie/the-matrix-0133093",
+  "id": "tt0133093",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "releaseInfo": "1999",
+  "videos": [],
+  "trailerStreams": [
+   {
+    "title": "The Matrix",
+    "ytId": "FVI84Dfx2-I"
+   },
+   {
+    "title": "The Matrix",
+    "ytId": "d0XTFAMmhrE"
+   },
+   {
+    "title": "The Matrix",
+    "ytId": "nUEQNVV3Gfs"
+   },
+   {
+    "title": "The Matrix",
+    "ytId": "L0fw0WzFaBM"
+   }
+  ],
+  "links": [
+   {
+    "name": "8.7",
+    "category": "imdb",
+    "url": "https://imdb.com/title/tt0133093"
+   },
+   {
+    "name": "The Matrix",
+    "category": "share",
+    "url": "https://www.strem.io/s/movie/the-matrix-0133093"
+   },
+   {
+    "name": "Action",
+    "category": "Genres",
+    "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+   },
+   {
+    "name": "Sci-Fi",
+    "category": "Genres",
+    "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
+   },
+   {
+    "name": "Keanu Reeves",
+    "category": "Cast",
+    "url": "stremio:///search?search=Keanu%20Reeves"
+   },
+   {
+    "name": "Laurence Fishburne",
+    "category": "Cast",
+    "url": "stremio:///search?search=Laurence%20Fishburne"
+   },
+   {
+    "name": "Carrie-Anne Moss",
+    "category": "Cast",
+    "url": "stremio:///search?search=Carrie-Anne%20Moss"
+   },
+   {
+    "name": "Lilly Wachowski",
+    "category": "Writers",
+    "url": "stremio:///search?search=Lilly%20Wachowski"
+   },
+   {
+    "name": "Lana Wachowski",
+    "category": "Writers",
+    "url": "stremio:///search?search=Lana%20Wachowski"
+   },
+   {
+    "name": "Lana Wachowski",
+    "category": "Directors",
+    "url": "stremio:///search?search=Lana%20Wachowski"
+   },
+   {
+    "name": "Lilly Wachowski",
+    "category": "Directors",
+    "url": "stremio:///search?search=Lilly%20Wachowski"
+   }
+  ],
+  "behaviorHints": {
+   "defaultVideoId": "tt0133093",
+   "hasScheduledVideos": false
+  }
+ }
+}

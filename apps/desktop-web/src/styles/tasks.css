@@ -1,0 +1,174 @@
+/* 任务中心与媒体来源。 */
+
+.tasks,
+.sources {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}
+
+.tasks__head,
+.sources__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.tasks__title,
+.sources__title {
+  font-size: var(--font-size-xl);
+}
+
+.tasks__summary,
+.sources__sub {
+  color: var(--text-muted);
+}
+
+.tasks__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.tasks__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--hit-min);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-muted);
+  transition:
+    background-color var(--motion-hover),
+    color var(--motion-hover);
+}
+
+.tasks__tab:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.tasks__tab--active {
+  border-color: transparent;
+  background: var(--ember);
+  color: var(--on-ember);
+}
+
+.tasks__tab-count {
+  font-size: var(--font-size-xs);
+  opacity: 0.8;
+}
+
+.tasks__more {
+  display: grid;
+  place-items: center;
+  padding-top: var(--space-3);
+}
+
+/* ── 扫描进度 ─────────────────────────────────────────── */
+.scans,
+.jobs,
+.sources__list {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.scan,
+.job,
+.source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+}
+
+.scan {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.scan__main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+}
+
+.scan__title,
+.job__kind,
+.source__label {
+  font-weight: 600;
+}
+
+.scan__text,
+.job__meta,
+.source__meta {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.scan__message {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.scan__actions,
+.job__actions,
+.source__actions {
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+
+.job__main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+}
+
+.job__error {
+  flex: 1 1 100%;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  overflow-wrap: anywhere;
+}
+
+.job__code {
+  color: var(--text-faint);
+}
+
+/* ── 来源 ─────────────────────────────────────────────── */
+.source__main {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.source__title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.source__path {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  overflow-wrap: anywhere;
+}

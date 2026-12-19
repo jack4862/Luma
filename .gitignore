@@ -1,0 +1,35 @@
+# Build outputs
+target/
+dist/
+node_modules/
+.vite/
+.turbo/
+src-tauri/gen/
+
+# Runtime binaries distributed through GitHub Releases
+/src-tauri/binaries/*.exe
+/src-tauri/binaries/*.dll
+
+# Local application data and secrets
+.env
+.env.*
+!.env.example
+data/
+.luma/
+.screenshots/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+

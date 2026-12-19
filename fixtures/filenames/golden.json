@@ -1,0 +1,6789 @@
+{
+  "generatedBy": "tools/gen-fixtures.mjs",
+  "cases": [
+    {
+      "id": "movie-matrix#t0",
+      "baseId": "movie-matrix",
+      "file": "The.Matrix.1999.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Matrix",
+        "year": 1999,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 603,
+      "category": "movie"
+    },
+    {
+      "id": "movie-matrix#s0",
+      "baseId": "movie-matrix",
+      "file": "The Matrix 1999 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Matrix",
+        "year": 1999,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 603,
+      "category": "movie"
+    },
+    {
+      "id": "movie-matrix#t1",
+      "baseId": "movie-matrix",
+      "file": "The.Matrix.1999.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Matrix",
+        "year": 1999,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 603,
+      "category": "movie"
+    },
+    {
+      "id": "movie-matrix#t2",
+      "baseId": "movie-matrix",
+      "file": "The.Matrix.1999.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Matrix",
+        "year": 1999,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 603,
+      "category": "movie"
+    },
+    {
+      "id": "movie-matrix#t3",
+      "baseId": "movie-matrix",
+      "file": "The.Matrix.1999.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Matrix",
+        "year": 1999,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 603,
+      "category": "movie"
+    },
+    {
+      "id": "movie-matrix#t4",
+      "baseId": "movie-matrix",
+      "file": "The.Matrix.1999.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Matrix",
+        "year": 1999,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 603,
+      "category": "movie"
+    },
+    {
+      "id": "movie-matrix#t5",
+      "baseId": "movie-matrix",
+      "file": "The.Matrix.1999.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Matrix",
+        "year": 1999,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 603,
+      "category": "movie"
+    },
+    {
+      "id": "movie-blade-runner-2049#t0",
+      "baseId": "movie-blade-runner-2049",
+      "file": "Blade.Runner.2049.2017.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Blade Runner 2049",
+        "year": 2017,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 335984,
+      "category": "movie"
+    },
+    {
+      "id": "movie-blade-runner-2049#s0",
+      "baseId": "movie-blade-runner-2049",
+      "file": "Blade Runner 2049 2017 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Blade Runner 2049",
+        "year": 2017,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 335984,
+      "category": "movie"
+    },
+    {
+      "id": "movie-blade-runner-2049#t1",
+      "baseId": "movie-blade-runner-2049",
+      "file": "Blade.Runner.2049.2017.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Blade Runner 2049",
+        "year": 2017,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 335984,
+      "category": "movie"
+    },
+    {
+      "id": "movie-blade-runner-2049#t2",
+      "baseId": "movie-blade-runner-2049",
+      "file": "Blade.Runner.2049.2017.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Blade Runner 2049",
+        "year": 2017,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 335984,
+      "category": "movie"
+    },
+    {
+      "id": "movie-blade-runner-2049#t3",
+      "baseId": "movie-blade-runner-2049",
+      "file": "Blade.Runner.2049.2017.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Blade Runner 2049",
+        "year": 2017,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 335984,
+      "category": "movie"
+    },
+    {
+      "id": "movie-blade-runner-2049#t4",
+      "baseId": "movie-blade-runner-2049",
+      "file": "Blade.Runner.2049.2017.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Blade Runner 2049",
+        "year": 2017,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 335984,
+      "category": "movie"
+    },
+    {
+      "id": "movie-blade-runner-2049#t5",
+      "baseId": "movie-blade-runner-2049",
+      "file": "Blade.Runner.2049.2017.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Blade Runner 2049",
+        "year": 2017,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 335984,
+      "category": "movie"
+    },
+    {
+      "id": "movie-1917#t0",
+      "baseId": "movie-1917",
+      "file": "1917.2019.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 530915,
+      "category": "movie"
+    },
+    {
+      "id": "movie-1917#s0",
+      "baseId": "movie-1917",
+      "file": "1917 2019 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 530915,
+      "category": "movie"
+    },
+    {
+      "id": "movie-1917#t1",
+      "baseId": "movie-1917",
+      "file": "1917.2019.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 530915,
+      "category": "movie"
+    },
+    {
+      "id": "movie-1917#t2",
+      "baseId": "movie-1917",
+      "file": "1917.2019.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 530915,
+      "category": "movie"
+    },
+    {
+      "id": "movie-1917#t3",
+      "baseId": "movie-1917",
+      "file": "1917.2019.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 530915,
+      "category": "movie"
+    },
+    {
+      "id": "movie-1917#t4",
+      "baseId": "movie-1917",
+      "file": "1917.2019.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 530915,
+      "category": "movie"
+    },
+    {
+      "id": "movie-1917#t5",
+      "baseId": "movie-1917",
+      "file": "1917.2019.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 530915,
+      "category": "movie"
+    },
+    {
+      "id": "movie-dune#t0",
+      "baseId": "movie-dune",
+      "file": "Dune.2021.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Dune",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 438631,
+      "category": "movie"
+    },
+    {
+      "id": "movie-dune#s0",
+      "baseId": "movie-dune",
+      "file": "Dune 2021 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Dune",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 438631,
+      "category": "movie"
+    },
+    {
+      "id": "movie-dune#t1",
+      "baseId": "movie-dune",
+      "file": "Dune.2021.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Dune",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 438631,
+      "category": "movie"
+    },
+    {
+      "id": "movie-dune#t2",
+      "baseId": "movie-dune",
+      "file": "Dune.2021.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Dune",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 438631,
+      "category": "movie"
+    },
+    {
+      "id": "movie-dune#t3",
+      "baseId": "movie-dune",
+      "file": "Dune.2021.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Dune",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 438631,
+      "category": "movie"
+    },
+    {
+      "id": "movie-dune#t4",
+      "baseId": "movie-dune",
+      "file": "Dune.2021.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Dune",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 438631,
+      "category": "movie"
+    },
+    {
+      "id": "movie-dune#t5",
+      "baseId": "movie-dune",
+      "file": "Dune.2021.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Dune",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 438631,
+      "category": "movie"
+    },
+    {
+      "id": "movie-interstellar#t0",
+      "baseId": "movie-interstellar",
+      "file": "Interstellar.2014.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Interstellar",
+        "year": 2014,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 157336,
+      "category": "movie"
+    },
+    {
+      "id": "movie-interstellar#s0",
+      "baseId": "movie-interstellar",
+      "file": "Interstellar 2014 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Interstellar",
+        "year": 2014,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 157336,
+      "category": "movie"
+    },
+    {
+      "id": "movie-interstellar#t1",
+      "baseId": "movie-interstellar",
+      "file": "Interstellar.2014.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Interstellar",
+        "year": 2014,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 157336,
+      "category": "movie"
+    },
+    {
+      "id": "movie-interstellar#t2",
+      "baseId": "movie-interstellar",
+      "file": "Interstellar.2014.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Interstellar",
+        "year": 2014,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 157336,
+      "category": "movie"
+    },
+    {
+      "id": "movie-interstellar#t3",
+      "baseId": "movie-interstellar",
+      "file": "Interstellar.2014.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Interstellar",
+        "year": 2014,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 157336,
+      "category": "movie"
+    },
+    {
+      "id": "movie-interstellar#t4",
+      "baseId": "movie-interstellar",
+      "file": "Interstellar.2014.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Interstellar",
+        "year": 2014,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 157336,
+      "category": "movie"
+    },
+    {
+      "id": "movie-interstellar#t5",
+      "baseId": "movie-interstellar",
+      "file": "Interstellar.2014.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Interstellar",
+        "year": 2014,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 157336,
+      "category": "movie"
+    },
+    {
+      "id": "movie-parasite#t0",
+      "baseId": "movie-parasite",
+      "file": "Parasite.2019.KOREAN.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Parasite",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 496243,
+      "category": "movie"
+    },
+    {
+      "id": "movie-parasite#s0",
+      "baseId": "movie-parasite",
+      "file": "Parasite 2019 KOREAN 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Parasite",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 496243,
+      "category": "movie"
+    },
+    {
+      "id": "movie-parasite#t1",
+      "baseId": "movie-parasite",
+      "file": "Parasite.2019.KOREAN.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Parasite",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 496243,
+      "category": "movie"
+    },
+    {
+      "id": "movie-parasite#t2",
+      "baseId": "movie-parasite",
+      "file": "Parasite.2019.KOREAN.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Parasite",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 496243,
+      "category": "movie"
+    },
+    {
+      "id": "movie-parasite#t3",
+      "baseId": "movie-parasite",
+      "file": "Parasite.2019.KOREAN.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Parasite",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 496243,
+      "category": "movie"
+    },
+    {
+      "id": "movie-parasite#t4",
+      "baseId": "movie-parasite",
+      "file": "Parasite.2019.KOREAN.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Parasite",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 496243,
+      "category": "movie"
+    },
+    {
+      "id": "movie-parasite#t5",
+      "baseId": "movie-parasite",
+      "file": "Parasite.2019.KOREAN.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Parasite",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 496243,
+      "category": "movie"
+    },
+    {
+      "id": "movie-godfather#t0",
+      "baseId": "movie-godfather",
+      "file": "The.Godfather.1972.REMASTERED.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Godfather",
+        "year": 1972,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 238,
+      "category": "movie"
+    },
+    {
+      "id": "movie-godfather#s0",
+      "baseId": "movie-godfather",
+      "file": "The Godfather 1972 REMASTERED 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Godfather",
+        "year": 1972,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 238,
+      "category": "movie"
+    },
+    {
+      "id": "movie-godfather#t1",
+      "baseId": "movie-godfather",
+      "file": "The.Godfather.1972.REMASTERED.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Godfather",
+        "year": 1972,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 238,
+      "category": "movie"
+    },
+    {
+      "id": "movie-godfather#t2",
+      "baseId": "movie-godfather",
+      "file": "The.Godfather.1972.REMASTERED.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Godfather",
+        "year": 1972,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 238,
+      "category": "movie"
+    },
+    {
+      "id": "movie-godfather#t3",
+      "baseId": "movie-godfather",
+      "file": "The.Godfather.1972.REMASTERED.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Godfather",
+        "year": 1972,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 238,
+      "category": "movie"
+    },
+    {
+      "id": "movie-godfather#t4",
+      "baseId": "movie-godfather",
+      "file": "The.Godfather.1972.REMASTERED.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Godfather",
+        "year": 1972,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 238,
+      "category": "movie"
+    },
+    {
+      "id": "movie-godfather#t5",
+      "baseId": "movie-godfather",
+      "file": "The.Godfather.1972.REMASTERED.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Godfather",
+        "year": 1972,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 238,
+      "category": "movie"
+    },
+    {
+      "id": "movie-inception#t0",
+      "baseId": "movie-inception",
+      "file": "Inception.2010.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Inception",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 27205,
+      "category": "movie"
+    },
+    {
+      "id": "movie-inception#s0",
+      "baseId": "movie-inception",
+      "file": "Inception 2010 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Inception",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 27205,
+      "category": "movie"
+    },
+    {
+      "id": "movie-inception#t1",
+      "baseId": "movie-inception",
+      "file": "Inception.2010.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Inception",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 27205,
+      "category": "movie"
+    },
+    {
+      "id": "movie-inception#t2",
+      "baseId": "movie-inception",
+      "file": "Inception.2010.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Inception",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 27205,
+      "category": "movie"
+    },
+    {
+      "id": "movie-inception#t3",
+      "baseId": "movie-inception",
+      "file": "Inception.2010.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Inception",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 27205,
+      "category": "movie"
+    },
+    {
+      "id": "movie-inception#t4",
+      "baseId": "movie-inception",
+      "file": "Inception.2010.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Inception",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 27205,
+      "category": "movie"
+    },
+    {
+      "id": "movie-inception#t5",
+      "baseId": "movie-inception",
+      "file": "Inception.2010.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Inception",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 27205,
+      "category": "movie"
+    },
+    {
+      "id": "movie-se7en#t0",
+      "baseId": "movie-se7en",
+      "file": "Se7en.1995.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Se7en",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 807,
+      "category": "movie"
+    },
+    {
+      "id": "movie-se7en#s0",
+      "baseId": "movie-se7en",
+      "file": "Se7en 1995 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Se7en",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 807,
+      "category": "movie"
+    },
+    {
+      "id": "movie-se7en#t1",
+      "baseId": "movie-se7en",
+      "file": "Se7en.1995.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Se7en",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 807,
+      "category": "movie"
+    },
+    {
+      "id": "movie-se7en#t2",
+      "baseId": "movie-se7en",
+      "file": "Se7en.1995.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Se7en",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 807,
+      "category": "movie"
+    },
+    {
+      "id": "movie-se7en#t3",
+      "baseId": "movie-se7en",
+      "file": "Se7en.1995.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Se7en",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 807,
+      "category": "movie"
+    },
+    {
+      "id": "movie-se7en#t4",
+      "baseId": "movie-se7en",
+      "file": "Se7en.1995.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Se7en",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 807,
+      "category": "movie"
+    },
+    {
+      "id": "movie-se7en#t5",
+      "baseId": "movie-se7en",
+      "file": "Se7en.1995.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Se7en",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 807,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2001#t0",
+      "baseId": "movie-2001",
+      "file": "2001.A.Space.Odyssey.1968.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2001 A Space Odyssey",
+        "year": 1968,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 62,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2001#s0",
+      "baseId": "movie-2001",
+      "file": "2001 A Space Odyssey 1968 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2001 A Space Odyssey",
+        "year": 1968,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 62,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2001#t1",
+      "baseId": "movie-2001",
+      "file": "2001.A.Space.Odyssey.1968.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2001 A Space Odyssey",
+        "year": 1968,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 62,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2001#t2",
+      "baseId": "movie-2001",
+      "file": "2001.A.Space.Odyssey.1968.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2001 A Space Odyssey",
+        "year": 1968,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 62,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2001#t3",
+      "baseId": "movie-2001",
+      "file": "2001.A.Space.Odyssey.1968.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2001 A Space Odyssey",
+        "year": 1968,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 62,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2001#t4",
+      "baseId": "movie-2001",
+      "file": "2001.A.Space.Odyssey.1968.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2001 A Space Odyssey",
+        "year": 1968,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 62,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2001#t5",
+      "baseId": "movie-2001",
+      "file": "2001.A.Space.Odyssey.1968.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2001 A Space Odyssey",
+        "year": 1968,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 62,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spirited-away#t0",
+      "baseId": "movie-spirited-away",
+      "file": "Spirited.Away.2001.JAPANESE.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spirited Away",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 129,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spirited-away#s0",
+      "baseId": "movie-spirited-away",
+      "file": "Spirited Away 2001 JAPANESE 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spirited Away",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 129,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spirited-away#t1",
+      "baseId": "movie-spirited-away",
+      "file": "Spirited.Away.2001.JAPANESE.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spirited Away",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 129,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spirited-away#t2",
+      "baseId": "movie-spirited-away",
+      "file": "Spirited.Away.2001.JAPANESE.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spirited Away",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 129,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spirited-away#t3",
+      "baseId": "movie-spirited-away",
+      "file": "Spirited.Away.2001.JAPANESE.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spirited Away",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 129,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spirited-away#t4",
+      "baseId": "movie-spirited-away",
+      "file": "Spirited.Away.2001.JAPANESE.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spirited Away",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 129,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spirited-away#t5",
+      "baseId": "movie-spirited-away",
+      "file": "Spirited.Away.2001.JAPANESE.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spirited Away",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 129,
+      "category": "movie"
+    },
+    {
+      "id": "movie-shawshank#t0",
+      "baseId": "movie-shawshank",
+      "file": "The.Shawshank.Redemption.1994.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 278,
+      "category": "movie"
+    },
+    {
+      "id": "movie-shawshank#s0",
+      "baseId": "movie-shawshank",
+      "file": "The Shawshank Redemption 1994 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 278,
+      "category": "movie"
+    },
+    {
+      "id": "movie-shawshank#t1",
+      "baseId": "movie-shawshank",
+      "file": "The.Shawshank.Redemption.1994.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 278,
+      "category": "movie"
+    },
+    {
+      "id": "movie-shawshank#t2",
+      "baseId": "movie-shawshank",
+      "file": "The.Shawshank.Redemption.1994.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 278,
+      "category": "movie"
+    },
+    {
+      "id": "movie-shawshank#t3",
+      "baseId": "movie-shawshank",
+      "file": "The.Shawshank.Redemption.1994.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 278,
+      "category": "movie"
+    },
+    {
+      "id": "movie-shawshank#t4",
+      "baseId": "movie-shawshank",
+      "file": "The.Shawshank.Redemption.1994.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 278,
+      "category": "movie"
+    },
+    {
+      "id": "movie-shawshank#t5",
+      "baseId": "movie-shawshank",
+      "file": "The.Shawshank.Redemption.1994.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 278,
+      "category": "movie"
+    },
+    {
+      "id": "movie-la-vie-en-rose#t0",
+      "baseId": "movie-la-vie-en-rose",
+      "file": "La.Vie.En.Rose.2007.FRENCH.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "La Vie En Rose",
+        "year": 2007,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1408,
+      "category": "movie"
+    },
+    {
+      "id": "movie-la-vie-en-rose#s0",
+      "baseId": "movie-la-vie-en-rose",
+      "file": "La Vie En Rose 2007 FRENCH 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "La Vie En Rose",
+        "year": 2007,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1408,
+      "category": "movie"
+    },
+    {
+      "id": "movie-la-vie-en-rose#t1",
+      "baseId": "movie-la-vie-en-rose",
+      "file": "La.Vie.En.Rose.2007.FRENCH.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "La Vie En Rose",
+        "year": 2007,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1408,
+      "category": "movie"
+    },
+    {
+      "id": "movie-la-vie-en-rose#t2",
+      "baseId": "movie-la-vie-en-rose",
+      "file": "La.Vie.En.Rose.2007.FRENCH.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "La Vie En Rose",
+        "year": 2007,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1408,
+      "category": "movie"
+    },
+    {
+      "id": "movie-la-vie-en-rose#t3",
+      "baseId": "movie-la-vie-en-rose",
+      "file": "La.Vie.En.Rose.2007.FRENCH.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "La Vie En Rose",
+        "year": 2007,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1408,
+      "category": "movie"
+    },
+    {
+      "id": "movie-la-vie-en-rose#t4",
+      "baseId": "movie-la-vie-en-rose",
+      "file": "La.Vie.En.Rose.2007.FRENCH.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "La Vie En Rose",
+        "year": 2007,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1408,
+      "category": "movie"
+    },
+    {
+      "id": "movie-la-vie-en-rose#t5",
+      "baseId": "movie-la-vie-en-rose",
+      "file": "La.Vie.En.Rose.2007.FRENCH.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "La Vie En Rose",
+        "year": 2007,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1408,
+      "category": "movie"
+    },
+    {
+      "id": "movie-amelie#t0",
+      "baseId": "movie-amelie",
+      "file": "Amelie.2001.FRENCH.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Amelie",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 194,
+      "category": "movie"
+    },
+    {
+      "id": "movie-amelie#s0",
+      "baseId": "movie-amelie",
+      "file": "Amelie 2001 FRENCH 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Amelie",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 194,
+      "category": "movie"
+    },
+    {
+      "id": "movie-amelie#t1",
+      "baseId": "movie-amelie",
+      "file": "Amelie.2001.FRENCH.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Amelie",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 194,
+      "category": "movie"
+    },
+    {
+      "id": "movie-amelie#t2",
+      "baseId": "movie-amelie",
+      "file": "Amelie.2001.FRENCH.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Amelie",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 194,
+      "category": "movie"
+    },
+    {
+      "id": "movie-amelie#t3",
+      "baseId": "movie-amelie",
+      "file": "Amelie.2001.FRENCH.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Amelie",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 194,
+      "category": "movie"
+    },
+    {
+      "id": "movie-amelie#t4",
+      "baseId": "movie-amelie",
+      "file": "Amelie.2001.FRENCH.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Amelie",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 194,
+      "category": "movie"
+    },
+    {
+      "id": "movie-amelie#t5",
+      "baseId": "movie-amelie",
+      "file": "Amelie.2001.FRENCH.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Amelie",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 194,
+      "category": "movie"
+    },
+    {
+      "id": "movie-12-angry-men#t0",
+      "baseId": "movie-12-angry-men",
+      "file": "12.Angry.Men.1957.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "12 Angry Men",
+        "year": 1957,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 389,
+      "category": "movie"
+    },
+    {
+      "id": "movie-12-angry-men#s0",
+      "baseId": "movie-12-angry-men",
+      "file": "12 Angry Men 1957 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "12 Angry Men",
+        "year": 1957,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 389,
+      "category": "movie"
+    },
+    {
+      "id": "movie-12-angry-men#t1",
+      "baseId": "movie-12-angry-men",
+      "file": "12.Angry.Men.1957.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "12 Angry Men",
+        "year": 1957,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 389,
+      "category": "movie"
+    },
+    {
+      "id": "movie-12-angry-men#t2",
+      "baseId": "movie-12-angry-men",
+      "file": "12.Angry.Men.1957.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "12 Angry Men",
+        "year": 1957,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 389,
+      "category": "movie"
+    },
+    {
+      "id": "movie-12-angry-men#t3",
+      "baseId": "movie-12-angry-men",
+      "file": "12.Angry.Men.1957.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "12 Angry Men",
+        "year": 1957,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 389,
+      "category": "movie"
+    },
+    {
+      "id": "movie-12-angry-men#t4",
+      "baseId": "movie-12-angry-men",
+      "file": "12.Angry.Men.1957.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "12 Angry Men",
+        "year": 1957,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 389,
+      "category": "movie"
+    },
+    {
+      "id": "movie-12-angry-men#t5",
+      "baseId": "movie-12-angry-men",
+      "file": "12.Angry.Men.1957.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "12 Angry Men",
+        "year": 1957,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 389,
+      "category": "movie"
+    },
+    {
+      "id": "movie-3-idiots#t0",
+      "baseId": "movie-3-idiots",
+      "file": "3.Idiots.2009.HINDI.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 20453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-3-idiots#s0",
+      "baseId": "movie-3-idiots",
+      "file": "3 Idiots 2009 HINDI 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 20453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-3-idiots#t1",
+      "baseId": "movie-3-idiots",
+      "file": "3.Idiots.2009.HINDI.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 20453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-3-idiots#t2",
+      "baseId": "movie-3-idiots",
+      "file": "3.Idiots.2009.HINDI.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 20453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-3-idiots#t3",
+      "baseId": "movie-3-idiots",
+      "file": "3.Idiots.2009.HINDI.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 20453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-3-idiots#t4",
+      "baseId": "movie-3-idiots",
+      "file": "3.Idiots.2009.HINDI.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 20453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-3-idiots#t5",
+      "baseId": "movie-3-idiots",
+      "file": "3.Idiots.2009.HINDI.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 20453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-lotr-fellowship#t0",
+      "baseId": "movie-lotr-fellowship",
+      "file": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Lord of the Rings The Fellowship of the Ring",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 120,
+      "category": "movie"
+    },
+    {
+      "id": "movie-lotr-fellowship#s0",
+      "baseId": "movie-lotr-fellowship",
+      "file": "The Lord of the Rings The Fellowship of the Ring 2001 EXTENDED 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Lord of the Rings The Fellowship of the Ring",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 120,
+      "category": "movie"
+    },
+    {
+      "id": "movie-lotr-fellowship#t1",
+      "baseId": "movie-lotr-fellowship",
+      "file": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Lord of the Rings The Fellowship of the Ring",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 120,
+      "category": "movie"
+    },
+    {
+      "id": "movie-lotr-fellowship#t2",
+      "baseId": "movie-lotr-fellowship",
+      "file": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Lord of the Rings The Fellowship of the Ring",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 120,
+      "category": "movie"
+    },
+    {
+      "id": "movie-lotr-fellowship#t3",
+      "baseId": "movie-lotr-fellowship",
+      "file": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Lord of the Rings The Fellowship of the Ring",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 120,
+      "category": "movie"
+    },
+    {
+      "id": "movie-lotr-fellowship#t4",
+      "baseId": "movie-lotr-fellowship",
+      "file": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Lord of the Rings The Fellowship of the Ring",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 120,
+      "category": "movie"
+    },
+    {
+      "id": "movie-lotr-fellowship#t5",
+      "baseId": "movie-lotr-fellowship",
+      "file": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Lord of the Rings The Fellowship of the Ring",
+        "year": 2001,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 120,
+      "category": "movie"
+    },
+    {
+      "id": "movie-endgame#t0",
+      "baseId": "movie-endgame",
+      "file": "Avengers.Endgame.2019.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 299534,
+      "category": "movie"
+    },
+    {
+      "id": "movie-endgame#s0",
+      "baseId": "movie-endgame",
+      "file": "Avengers Endgame 2019 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 299534,
+      "category": "movie"
+    },
+    {
+      "id": "movie-endgame#t1",
+      "baseId": "movie-endgame",
+      "file": "Avengers.Endgame.2019.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 299534,
+      "category": "movie"
+    },
+    {
+      "id": "movie-endgame#t2",
+      "baseId": "movie-endgame",
+      "file": "Avengers.Endgame.2019.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 299534,
+      "category": "movie"
+    },
+    {
+      "id": "movie-endgame#t3",
+      "baseId": "movie-endgame",
+      "file": "Avengers.Endgame.2019.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 299534,
+      "category": "movie"
+    },
+    {
+      "id": "movie-endgame#t4",
+      "baseId": "movie-endgame",
+      "file": "Avengers.Endgame.2019.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 299534,
+      "category": "movie"
+    },
+    {
+      "id": "movie-endgame#t5",
+      "baseId": "movie-endgame",
+      "file": "Avengers.Endgame.2019.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 299534,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spiderverse#t0",
+      "baseId": "movie-spiderverse",
+      "file": "Spider-Man.Into.the.Spider-Verse.2018.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spider Man Into the Spider Verse",
+        "year": 2018,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 324857,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spiderverse#s0",
+      "baseId": "movie-spiderverse",
+      "file": "Spider-Man Into the Spider-Verse 2018 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spider Man Into the Spider Verse",
+        "year": 2018,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 324857,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spiderverse#t1",
+      "baseId": "movie-spiderverse",
+      "file": "Spider-Man.Into.the.Spider-Verse.2018.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spider Man Into the Spider Verse",
+        "year": 2018,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 324857,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spiderverse#t2",
+      "baseId": "movie-spiderverse",
+      "file": "Spider-Man.Into.the.Spider-Verse.2018.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spider Man Into the Spider Verse",
+        "year": 2018,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 324857,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spiderverse#t3",
+      "baseId": "movie-spiderverse",
+      "file": "Spider-Man.Into.the.Spider-Verse.2018.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spider Man Into the Spider Verse",
+        "year": 2018,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 324857,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spiderverse#t4",
+      "baseId": "movie-spiderverse",
+      "file": "Spider-Man.Into.the.Spider-Verse.2018.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spider Man Into the Spider Verse",
+        "year": 2018,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 324857,
+      "category": "movie"
+    },
+    {
+      "id": "movie-spiderverse#t5",
+      "baseId": "movie-spiderverse",
+      "file": "Spider-Man.Into.the.Spider-Verse.2018.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Spider Man Into the Spider Verse",
+        "year": 2018,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 324857,
+      "category": "movie"
+    },
+    {
+      "id": "movie-21-jump-street#t0",
+      "baseId": "movie-21-jump-street",
+      "file": "21.Jump.Street.2012.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "21 Jump Street",
+        "year": 2012,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 64688,
+      "category": "movie"
+    },
+    {
+      "id": "movie-21-jump-street#s0",
+      "baseId": "movie-21-jump-street",
+      "file": "21 Jump Street 2012 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "21 Jump Street",
+        "year": 2012,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 64688,
+      "category": "movie"
+    },
+    {
+      "id": "movie-21-jump-street#t1",
+      "baseId": "movie-21-jump-street",
+      "file": "21.Jump.Street.2012.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "21 Jump Street",
+        "year": 2012,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 64688,
+      "category": "movie"
+    },
+    {
+      "id": "movie-21-jump-street#t2",
+      "baseId": "movie-21-jump-street",
+      "file": "21.Jump.Street.2012.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "21 Jump Street",
+        "year": 2012,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 64688,
+      "category": "movie"
+    },
+    {
+      "id": "movie-21-jump-street#t3",
+      "baseId": "movie-21-jump-street",
+      "file": "21.Jump.Street.2012.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "21 Jump Street",
+        "year": 2012,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 64688,
+      "category": "movie"
+    },
+    {
+      "id": "movie-21-jump-street#t4",
+      "baseId": "movie-21-jump-street",
+      "file": "21.Jump.Street.2012.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "21 Jump Street",
+        "year": 2012,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 64688,
+      "category": "movie"
+    },
+    {
+      "id": "movie-21-jump-street#t5",
+      "baseId": "movie-21-jump-street",
+      "file": "21.Jump.Street.2012.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "21 Jump Street",
+        "year": 2012,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 64688,
+      "category": "movie"
+    },
+    {
+      "id": "movie-50-first-dates#t0",
+      "baseId": "movie-50-first-dates",
+      "file": "50.First.Dates.2004.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "50 First Dates",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1824,
+      "category": "movie"
+    },
+    {
+      "id": "movie-50-first-dates#s0",
+      "baseId": "movie-50-first-dates",
+      "file": "50 First Dates 2004 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "50 First Dates",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1824,
+      "category": "movie"
+    },
+    {
+      "id": "movie-50-first-dates#t1",
+      "baseId": "movie-50-first-dates",
+      "file": "50.First.Dates.2004.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "50 First Dates",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1824,
+      "category": "movie"
+    },
+    {
+      "id": "movie-50-first-dates#t2",
+      "baseId": "movie-50-first-dates",
+      "file": "50.First.Dates.2004.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "50 First Dates",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1824,
+      "category": "movie"
+    },
+    {
+      "id": "movie-50-first-dates#t3",
+      "baseId": "movie-50-first-dates",
+      "file": "50.First.Dates.2004.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "50 First Dates",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1824,
+      "category": "movie"
+    },
+    {
+      "id": "movie-50-first-dates#t4",
+      "baseId": "movie-50-first-dates",
+      "file": "50.First.Dates.2004.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "50 First Dates",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1824,
+      "category": "movie"
+    },
+    {
+      "id": "movie-50-first-dates#t5",
+      "baseId": "movie-50-first-dates",
+      "file": "50.First.Dates.2004.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "50 First Dates",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 1824,
+      "category": "movie"
+    },
+    {
+      "id": "movie-8-mile#t0",
+      "baseId": "movie-8-mile",
+      "file": "8.Mile.2002.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "8 Mile",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 65,
+      "category": "movie"
+    },
+    {
+      "id": "movie-8-mile#s0",
+      "baseId": "movie-8-mile",
+      "file": "8 Mile 2002 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "8 Mile",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 65,
+      "category": "movie"
+    },
+    {
+      "id": "movie-8-mile#t1",
+      "baseId": "movie-8-mile",
+      "file": "8.Mile.2002.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "8 Mile",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 65,
+      "category": "movie"
+    },
+    {
+      "id": "movie-8-mile#t2",
+      "baseId": "movie-8-mile",
+      "file": "8.Mile.2002.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "8 Mile",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 65,
+      "category": "movie"
+    },
+    {
+      "id": "movie-8-mile#t3",
+      "baseId": "movie-8-mile",
+      "file": "8.Mile.2002.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "8 Mile",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 65,
+      "category": "movie"
+    },
+    {
+      "id": "movie-8-mile#t4",
+      "baseId": "movie-8-mile",
+      "file": "8.Mile.2002.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "8 Mile",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 65,
+      "category": "movie"
+    },
+    {
+      "id": "movie-8-mile#t5",
+      "baseId": "movie-8-mile",
+      "file": "8.Mile.2002.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "8 Mile",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 65,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2046#t0",
+      "baseId": "movie-2046",
+      "file": "2046.2004.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2046",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 8439,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2046#s0",
+      "baseId": "movie-2046",
+      "file": "2046 2004 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2046",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 8439,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2046#t1",
+      "baseId": "movie-2046",
+      "file": "2046.2004.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2046",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 8439,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2046#t2",
+      "baseId": "movie-2046",
+      "file": "2046.2004.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2046",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 8439,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2046#t3",
+      "baseId": "movie-2046",
+      "file": "2046.2004.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2046",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 8439,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2046#t4",
+      "baseId": "movie-2046",
+      "file": "2046.2004.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2046",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 8439,
+      "category": "movie"
+    },
+    {
+      "id": "movie-2046#t5",
+      "baseId": "movie-2046",
+      "file": "2046.2004.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2046",
+        "year": 2004,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 8439,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth#t0",
+      "baseId": "movie-wandering-earth",
+      "file": "流浪地球.2019.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 535167,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth#s0",
+      "baseId": "movie-wandering-earth",
+      "file": "流浪地球 2019 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 535167,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth#t1",
+      "baseId": "movie-wandering-earth",
+      "file": "流浪地球.2019.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 535167,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth#t2",
+      "baseId": "movie-wandering-earth",
+      "file": "流浪地球.2019.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 535167,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth#t3",
+      "baseId": "movie-wandering-earth",
+      "file": "流浪地球.2019.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 535167,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth#t4",
+      "baseId": "movie-wandering-earth",
+      "file": "流浪地球.2019.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 535167,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth#t5",
+      "baseId": "movie-wandering-earth",
+      "file": "流浪地球.2019.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 535167,
+      "category": "movie"
+    },
+    {
+      "id": "movie-your-name#t0",
+      "baseId": "movie-your-name",
+      "file": "你的名字.2016.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "你的名字",
+        "year": 2016,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 372058,
+      "category": "movie"
+    },
+    {
+      "id": "movie-your-name#s0",
+      "baseId": "movie-your-name",
+      "file": "你的名字 2016 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "你的名字",
+        "year": 2016,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 372058,
+      "category": "movie"
+    },
+    {
+      "id": "movie-your-name#t1",
+      "baseId": "movie-your-name",
+      "file": "你的名字.2016.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "你的名字",
+        "year": 2016,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 372058,
+      "category": "movie"
+    },
+    {
+      "id": "movie-your-name#t2",
+      "baseId": "movie-your-name",
+      "file": "你的名字.2016.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "你的名字",
+        "year": 2016,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 372058,
+      "category": "movie"
+    },
+    {
+      "id": "movie-your-name#t3",
+      "baseId": "movie-your-name",
+      "file": "你的名字.2016.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "你的名字",
+        "year": 2016,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 372058,
+      "category": "movie"
+    },
+    {
+      "id": "movie-your-name#t4",
+      "baseId": "movie-your-name",
+      "file": "你的名字.2016.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "你的名字",
+        "year": 2016,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 372058,
+      "category": "movie"
+    },
+    {
+      "id": "movie-your-name#t5",
+      "baseId": "movie-your-name",
+      "file": "你的名字.2016.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "你的名字",
+        "year": 2016,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 372058,
+      "category": "movie"
+    },
+    {
+      "id": "movie-let-bullets-fly#t0",
+      "baseId": "movie-let-bullets-fly",
+      "file": "让子弹飞.2010.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "让子弹飞",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 203696,
+      "category": "movie"
+    },
+    {
+      "id": "movie-let-bullets-fly#s0",
+      "baseId": "movie-let-bullets-fly",
+      "file": "让子弹飞 2010 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "让子弹飞",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 203696,
+      "category": "movie"
+    },
+    {
+      "id": "movie-let-bullets-fly#t1",
+      "baseId": "movie-let-bullets-fly",
+      "file": "让子弹飞.2010.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "让子弹飞",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 203696,
+      "category": "movie"
+    },
+    {
+      "id": "movie-let-bullets-fly#t2",
+      "baseId": "movie-let-bullets-fly",
+      "file": "让子弹飞.2010.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "让子弹飞",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 203696,
+      "category": "movie"
+    },
+    {
+      "id": "movie-let-bullets-fly#t3",
+      "baseId": "movie-let-bullets-fly",
+      "file": "让子弹飞.2010.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "让子弹飞",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 203696,
+      "category": "movie"
+    },
+    {
+      "id": "movie-let-bullets-fly#t4",
+      "baseId": "movie-let-bullets-fly",
+      "file": "让子弹飞.2010.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "让子弹飞",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 203696,
+      "category": "movie"
+    },
+    {
+      "id": "movie-let-bullets-fly#t5",
+      "baseId": "movie-let-bullets-fly",
+      "file": "让子弹飞.2010.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "让子弹飞",
+        "year": 2010,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 203696,
+      "category": "movie"
+    },
+    {
+      "id": "movie-infernal-affairs#t0",
+      "baseId": "movie-infernal-affairs",
+      "file": "无间道.2002.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "无间道",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10775,
+      "category": "movie"
+    },
+    {
+      "id": "movie-infernal-affairs#s0",
+      "baseId": "movie-infernal-affairs",
+      "file": "无间道 2002 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "无间道",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10775,
+      "category": "movie"
+    },
+    {
+      "id": "movie-infernal-affairs#t1",
+      "baseId": "movie-infernal-affairs",
+      "file": "无间道.2002.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "无间道",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10775,
+      "category": "movie"
+    },
+    {
+      "id": "movie-infernal-affairs#t2",
+      "baseId": "movie-infernal-affairs",
+      "file": "无间道.2002.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "无间道",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10775,
+      "category": "movie"
+    },
+    {
+      "id": "movie-infernal-affairs#t3",
+      "baseId": "movie-infernal-affairs",
+      "file": "无间道.2002.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "无间道",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10775,
+      "category": "movie"
+    },
+    {
+      "id": "movie-infernal-affairs#t4",
+      "baseId": "movie-infernal-affairs",
+      "file": "无间道.2002.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "无间道",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10775,
+      "category": "movie"
+    },
+    {
+      "id": "movie-infernal-affairs#t5",
+      "baseId": "movie-infernal-affairs",
+      "file": "无间道.2002.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "无间道",
+        "year": 2002,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10775,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crouching-tiger#t0",
+      "baseId": "movie-crouching-tiger",
+      "file": "卧虎藏龙.2000.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "卧虎藏龙",
+        "year": 2000,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 146,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crouching-tiger#s0",
+      "baseId": "movie-crouching-tiger",
+      "file": "卧虎藏龙 2000 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "卧虎藏龙",
+        "year": 2000,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 146,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crouching-tiger#t1",
+      "baseId": "movie-crouching-tiger",
+      "file": "卧虎藏龙.2000.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "卧虎藏龙",
+        "year": 2000,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 146,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crouching-tiger#t2",
+      "baseId": "movie-crouching-tiger",
+      "file": "卧虎藏龙.2000.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "卧虎藏龙",
+        "year": 2000,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 146,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crouching-tiger#t3",
+      "baseId": "movie-crouching-tiger",
+      "file": "卧虎藏龙.2000.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "卧虎藏龙",
+        "year": 2000,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 146,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crouching-tiger#t4",
+      "baseId": "movie-crouching-tiger",
+      "file": "卧虎藏龙.2000.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "卧虎藏龙",
+        "year": 2000,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 146,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crouching-tiger#t5",
+      "baseId": "movie-crouching-tiger",
+      "file": "卧虎藏龙.2000.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "卧虎藏龙",
+        "year": 2000,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 146,
+      "category": "movie"
+    },
+    {
+      "id": "movie-nezha#t0",
+      "baseId": "movie-nezha",
+      "file": "哪吒之魔童降世.2019.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "哪吒之魔童降世",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 615453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-nezha#s0",
+      "baseId": "movie-nezha",
+      "file": "哪吒之魔童降世 2019 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "哪吒之魔童降世",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 615453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-nezha#t1",
+      "baseId": "movie-nezha",
+      "file": "哪吒之魔童降世.2019.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "哪吒之魔童降世",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 615453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-nezha#t2",
+      "baseId": "movie-nezha",
+      "file": "哪吒之魔童降世.2019.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "哪吒之魔童降世",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 615453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-nezha#t3",
+      "baseId": "movie-nezha",
+      "file": "哪吒之魔童降世.2019.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "哪吒之魔童降世",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 615453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-nezha#t4",
+      "baseId": "movie-nezha",
+      "file": "哪吒之魔童降世.2019.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "哪吒之魔童降世",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 615453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-nezha#t5",
+      "baseId": "movie-nezha",
+      "file": "哪吒之魔童降世.2019.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "哪吒之魔童降世",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 615453,
+      "category": "movie"
+    },
+    {
+      "id": "movie-farewell-concubine#t0",
+      "baseId": "movie-farewell-concubine",
+      "file": "霸王别姬.1993.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "霸王别姬",
+        "year": 1993,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10997,
+      "category": "movie"
+    },
+    {
+      "id": "movie-farewell-concubine#s0",
+      "baseId": "movie-farewell-concubine",
+      "file": "霸王别姬 1993 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "霸王别姬",
+        "year": 1993,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10997,
+      "category": "movie"
+    },
+    {
+      "id": "movie-farewell-concubine#t1",
+      "baseId": "movie-farewell-concubine",
+      "file": "霸王别姬.1993.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "霸王别姬",
+        "year": 1993,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10997,
+      "category": "movie"
+    },
+    {
+      "id": "movie-farewell-concubine#t2",
+      "baseId": "movie-farewell-concubine",
+      "file": "霸王别姬.1993.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "霸王别姬",
+        "year": 1993,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10997,
+      "category": "movie"
+    },
+    {
+      "id": "movie-farewell-concubine#t3",
+      "baseId": "movie-farewell-concubine",
+      "file": "霸王别姬.1993.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "霸王别姬",
+        "year": 1993,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10997,
+      "category": "movie"
+    },
+    {
+      "id": "movie-farewell-concubine#t4",
+      "baseId": "movie-farewell-concubine",
+      "file": "霸王别姬.1993.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "霸王别姬",
+        "year": 1993,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10997,
+      "category": "movie"
+    },
+    {
+      "id": "movie-farewell-concubine#t5",
+      "baseId": "movie-farewell-concubine",
+      "file": "霸王别姬.1993.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "霸王别姬",
+        "year": 1993,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 10997,
+      "category": "movie"
+    },
+    {
+      "id": "movie-chinese-odyssey#t0",
+      "baseId": "movie-chinese-odyssey",
+      "file": "大话西游之月光宝盒.1995.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "大话西游之月光宝盒",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 13310,
+      "category": "movie"
+    },
+    {
+      "id": "movie-chinese-odyssey#s0",
+      "baseId": "movie-chinese-odyssey",
+      "file": "大话西游之月光宝盒 1995 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "大话西游之月光宝盒",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 13310,
+      "category": "movie"
+    },
+    {
+      "id": "movie-chinese-odyssey#t1",
+      "baseId": "movie-chinese-odyssey",
+      "file": "大话西游之月光宝盒.1995.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "大话西游之月光宝盒",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 13310,
+      "category": "movie"
+    },
+    {
+      "id": "movie-chinese-odyssey#t2",
+      "baseId": "movie-chinese-odyssey",
+      "file": "大话西游之月光宝盒.1995.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "大话西游之月光宝盒",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 13310,
+      "category": "movie"
+    },
+    {
+      "id": "movie-chinese-odyssey#t3",
+      "baseId": "movie-chinese-odyssey",
+      "file": "大话西游之月光宝盒.1995.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "大话西游之月光宝盒",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 13310,
+      "category": "movie"
+    },
+    {
+      "id": "movie-chinese-odyssey#t4",
+      "baseId": "movie-chinese-odyssey",
+      "file": "大话西游之月光宝盒.1995.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "大话西游之月光宝盒",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 13310,
+      "category": "movie"
+    },
+    {
+      "id": "movie-chinese-odyssey#t5",
+      "baseId": "movie-chinese-odyssey",
+      "file": "大话西游之月光宝盒.1995.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "大话西游之月光宝盒",
+        "year": 1995,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 13310,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crazy-stone#t0",
+      "baseId": "movie-crazy-stone",
+      "file": "疯狂的石头.2006.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "疯狂的石头",
+        "year": 2006,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 2133,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crazy-stone#s0",
+      "baseId": "movie-crazy-stone",
+      "file": "疯狂的石头 2006 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "疯狂的石头",
+        "year": 2006,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 2133,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crazy-stone#t1",
+      "baseId": "movie-crazy-stone",
+      "file": "疯狂的石头.2006.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "疯狂的石头",
+        "year": 2006,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 2133,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crazy-stone#t2",
+      "baseId": "movie-crazy-stone",
+      "file": "疯狂的石头.2006.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "疯狂的石头",
+        "year": 2006,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 2133,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crazy-stone#t3",
+      "baseId": "movie-crazy-stone",
+      "file": "疯狂的石头.2006.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "疯狂的石头",
+        "year": 2006,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 2133,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crazy-stone#t4",
+      "baseId": "movie-crazy-stone",
+      "file": "疯狂的石头.2006.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "疯狂的石头",
+        "year": 2006,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 2133,
+      "category": "movie"
+    },
+    {
+      "id": "movie-crazy-stone#t5",
+      "baseId": "movie-crazy-stone",
+      "file": "疯狂的石头.2006.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "疯狂的石头",
+        "year": 2006,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 2133,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth-2#t0",
+      "baseId": "movie-wandering-earth-2",
+      "file": "流浪地球2.2023.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球2",
+        "year": 2023,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 842675,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth-2#s0",
+      "baseId": "movie-wandering-earth-2",
+      "file": "流浪地球2 2023 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球2",
+        "year": 2023,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 842675,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth-2#t1",
+      "baseId": "movie-wandering-earth-2",
+      "file": "流浪地球2.2023.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球2",
+        "year": 2023,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 842675,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth-2#t2",
+      "baseId": "movie-wandering-earth-2",
+      "file": "流浪地球2.2023.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球2",
+        "year": 2023,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 842675,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth-2#t3",
+      "baseId": "movie-wandering-earth-2",
+      "file": "流浪地球2.2023.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球2",
+        "year": 2023,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 842675,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth-2#t4",
+      "baseId": "movie-wandering-earth-2",
+      "file": "流浪地球2.2023.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球2",
+        "year": 2023,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 842675,
+      "category": "movie"
+    },
+    {
+      "id": "movie-wandering-earth-2#t5",
+      "baseId": "movie-wandering-earth-2",
+      "file": "流浪地球2.2023.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "流浪地球2",
+        "year": 2023,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 842675,
+      "category": "movie"
+    },
+    {
+      "id": "movie-battle-lake#t0",
+      "baseId": "movie-battle-lake",
+      "file": "长津湖.2021.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "长津湖",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 758866,
+      "category": "movie"
+    },
+    {
+      "id": "movie-battle-lake#s0",
+      "baseId": "movie-battle-lake",
+      "file": "长津湖 2021 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "长津湖",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 758866,
+      "category": "movie"
+    },
+    {
+      "id": "movie-battle-lake#t1",
+      "baseId": "movie-battle-lake",
+      "file": "长津湖.2021.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "长津湖",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 758866,
+      "category": "movie"
+    },
+    {
+      "id": "movie-battle-lake#t2",
+      "baseId": "movie-battle-lake",
+      "file": "长津湖.2021.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "长津湖",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 758866,
+      "category": "movie"
+    },
+    {
+      "id": "movie-battle-lake#t3",
+      "baseId": "movie-battle-lake",
+      "file": "长津湖.2021.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "长津湖",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 758866,
+      "category": "movie"
+    },
+    {
+      "id": "movie-battle-lake#t4",
+      "baseId": "movie-battle-lake",
+      "file": "长津湖.2021.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "长津湖",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 758866,
+      "category": "movie"
+    },
+    {
+      "id": "movie-battle-lake#t5",
+      "baseId": "movie-battle-lake",
+      "file": "长津湖.2021.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "长津湖",
+        "year": 2021,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": 758866,
+      "category": "movie"
+    },
+    {
+      "id": "series-breaking-bad-s01e01#t0",
+      "baseId": "series-breaking-bad-s01e01",
+      "file": "Breaking.Bad.S01E01.2008.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": 2008,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-s01e01#s0",
+      "baseId": "series-breaking-bad-s01e01",
+      "file": "Breaking Bad S01E01 2008 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": 2008,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-s01e01#t1",
+      "baseId": "series-breaking-bad-s01e01",
+      "file": "Breaking.Bad.S01E01.2008.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": 2008,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-s01e01#t2",
+      "baseId": "series-breaking-bad-s01e01",
+      "file": "Breaking.Bad.S01E01.2008.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": 2008,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-s01e01#t3",
+      "baseId": "series-breaking-bad-s01e01",
+      "file": "Breaking.Bad.S01E01.2008.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": 2008,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-s01e01#t4",
+      "baseId": "series-breaking-bad-s01e01",
+      "file": "Breaking.Bad.S01E01.2008.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": 2008,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-s01e01#t5",
+      "baseId": "series-breaking-bad-s01e01",
+      "file": "Breaking.Bad.S01E01.2008.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": 2008,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-double#t0",
+      "baseId": "series-breaking-bad-double",
+      "file": "Breaking.Bad.S01E01-E02.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-double#s0",
+      "baseId": "series-breaking-bad-double",
+      "file": "Breaking Bad S01E01-E02 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-double#t1",
+      "baseId": "series-breaking-bad-double",
+      "file": "Breaking.Bad.S01E01-E02.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-double#t2",
+      "baseId": "series-breaking-bad-double",
+      "file": "Breaking.Bad.S01E01-E02.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-double#t3",
+      "baseId": "series-breaking-bad-double",
+      "file": "Breaking.Bad.S01E01-E02.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-double#t4",
+      "baseId": "series-breaking-bad-double",
+      "file": "Breaking.Bad.S01E01-E02.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-breaking-bad-double#t5",
+      "baseId": "series-breaking-bad-double",
+      "file": "Breaking.Bad.S01E01-E02.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Breaking Bad",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 1396,
+      "category": "series"
+    },
+    {
+      "id": "series-got-s08e06#t0",
+      "baseId": "series-got-s08e06",
+      "file": "Game.of.Thrones.S08E06.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Game of Thrones",
+        "year": null,
+        "season": 8,
+        "episode": 6,
+        "isSeries": true
+      },
+      "tmdbId": 1399,
+      "category": "series"
+    },
+    {
+      "id": "series-got-s08e06#s0",
+      "baseId": "series-got-s08e06",
+      "file": "Game of Thrones S08E06 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Game of Thrones",
+        "year": null,
+        "season": 8,
+        "episode": 6,
+        "isSeries": true
+      },
+      "tmdbId": 1399,
+      "category": "series"
+    },
+    {
+      "id": "series-got-s08e06#t1",
+      "baseId": "series-got-s08e06",
+      "file": "Game.of.Thrones.S08E06.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Game of Thrones",
+        "year": null,
+        "season": 8,
+        "episode": 6,
+        "isSeries": true
+      },
+      "tmdbId": 1399,
+      "category": "series"
+    },
+    {
+      "id": "series-got-s08e06#t2",
+      "baseId": "series-got-s08e06",
+      "file": "Game.of.Thrones.S08E06.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Game of Thrones",
+        "year": null,
+        "season": 8,
+        "episode": 6,
+        "isSeries": true
+      },
+      "tmdbId": 1399,
+      "category": "series"
+    },
+    {
+      "id": "series-got-s08e06#t3",
+      "baseId": "series-got-s08e06",
+      "file": "Game.of.Thrones.S08E06.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Game of Thrones",
+        "year": null,
+        "season": 8,
+        "episode": 6,
+        "isSeries": true
+      },
+      "tmdbId": 1399,
+      "category": "series"
+    },
+    {
+      "id": "series-got-s08e06#t4",
+      "baseId": "series-got-s08e06",
+      "file": "Game.of.Thrones.S08E06.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Game of Thrones",
+        "year": null,
+        "season": 8,
+        "episode": 6,
+        "isSeries": true
+      },
+      "tmdbId": 1399,
+      "category": "series"
+    },
+    {
+      "id": "series-got-s08e06#t5",
+      "baseId": "series-got-s08e06",
+      "file": "Game.of.Thrones.S08E06.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Game of Thrones",
+        "year": null,
+        "season": 8,
+        "episode": 6,
+        "isSeries": true
+      },
+      "tmdbId": 1399,
+      "category": "series"
+    },
+    {
+      "id": "series-friends-s01e05#t0",
+      "baseId": "series-friends-s01e05",
+      "file": "Friends.S01E05.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Friends",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": 1668,
+      "category": "series"
+    },
+    {
+      "id": "series-friends-s01e05#s0",
+      "baseId": "series-friends-s01e05",
+      "file": "Friends S01E05 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Friends",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": 1668,
+      "category": "series"
+    },
+    {
+      "id": "series-friends-s01e05#t1",
+      "baseId": "series-friends-s01e05",
+      "file": "Friends.S01E05.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Friends",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": 1668,
+      "category": "series"
+    },
+    {
+      "id": "series-friends-s01e05#t2",
+      "baseId": "series-friends-s01e05",
+      "file": "Friends.S01E05.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Friends",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": 1668,
+      "category": "series"
+    },
+    {
+      "id": "series-friends-s01e05#t3",
+      "baseId": "series-friends-s01e05",
+      "file": "Friends.S01E05.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Friends",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": 1668,
+      "category": "series"
+    },
+    {
+      "id": "series-friends-s01e05#t4",
+      "baseId": "series-friends-s01e05",
+      "file": "Friends.S01E05.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Friends",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": 1668,
+      "category": "series"
+    },
+    {
+      "id": "series-friends-s01e05#t5",
+      "baseId": "series-friends-s01e05",
+      "file": "Friends.S01E05.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Friends",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": 1668,
+      "category": "series"
+    },
+    {
+      "id": "series-office-us-s02e03#t0",
+      "baseId": "series-office-us-s02e03",
+      "file": "The.Office.US.S02E03.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Office US",
+        "year": null,
+        "season": 2,
+        "episode": 3,
+        "isSeries": true
+      },
+      "tmdbId": 2316,
+      "category": "series"
+    },
+    {
+      "id": "series-office-us-s02e03#s0",
+      "baseId": "series-office-us-s02e03",
+      "file": "The Office US S02E03 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Office US",
+        "year": null,
+        "season": 2,
+        "episode": 3,
+        "isSeries": true
+      },
+      "tmdbId": 2316,
+      "category": "series"
+    },
+    {
+      "id": "series-office-us-s02e03#t1",
+      "baseId": "series-office-us-s02e03",
+      "file": "The.Office.US.S02E03.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Office US",
+        "year": null,
+        "season": 2,
+        "episode": 3,
+        "isSeries": true
+      },
+      "tmdbId": 2316,
+      "category": "series"
+    },
+    {
+      "id": "series-office-us-s02e03#t2",
+      "baseId": "series-office-us-s02e03",
+      "file": "The.Office.US.S02E03.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Office US",
+        "year": null,
+        "season": 2,
+        "episode": 3,
+        "isSeries": true
+      },
+      "tmdbId": 2316,
+      "category": "series"
+    },
+    {
+      "id": "series-office-us-s02e03#t3",
+      "baseId": "series-office-us-s02e03",
+      "file": "The.Office.US.S02E03.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Office US",
+        "year": null,
+        "season": 2,
+        "episode": 3,
+        "isSeries": true
+      },
+      "tmdbId": 2316,
+      "category": "series"
+    },
+    {
+      "id": "series-office-us-s02e03#t4",
+      "baseId": "series-office-us-s02e03",
+      "file": "The.Office.US.S02E03.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Office US",
+        "year": null,
+        "season": 2,
+        "episode": 3,
+        "isSeries": true
+      },
+      "tmdbId": 2316,
+      "category": "series"
+    },
+    {
+      "id": "series-office-us-s02e03#t5",
+      "baseId": "series-office-us-s02e03",
+      "file": "The.Office.US.S02E03.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Office US",
+        "year": null,
+        "season": 2,
+        "episode": 3,
+        "isSeries": true
+      },
+      "tmdbId": 2316,
+      "category": "series"
+    },
+    {
+      "id": "series-sherlock-s01e01#t0",
+      "baseId": "series-sherlock-s01e01",
+      "file": "Sherlock.S01E01.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Sherlock",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 19885,
+      "category": "series"
+    },
+    {
+      "id": "series-sherlock-s01e01#s0",
+      "baseId": "series-sherlock-s01e01",
+      "file": "Sherlock S01E01 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Sherlock",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 19885,
+      "category": "series"
+    },
+    {
+      "id": "series-sherlock-s01e01#t1",
+      "baseId": "series-sherlock-s01e01",
+      "file": "Sherlock.S01E01.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Sherlock",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 19885,
+      "category": "series"
+    },
+    {
+      "id": "series-sherlock-s01e01#t2",
+      "baseId": "series-sherlock-s01e01",
+      "file": "Sherlock.S01E01.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Sherlock",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 19885,
+      "category": "series"
+    },
+    {
+      "id": "series-sherlock-s01e01#t3",
+      "baseId": "series-sherlock-s01e01",
+      "file": "Sherlock.S01E01.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Sherlock",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 19885,
+      "category": "series"
+    },
+    {
+      "id": "series-sherlock-s01e01#t4",
+      "baseId": "series-sherlock-s01e01",
+      "file": "Sherlock.S01E01.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Sherlock",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 19885,
+      "category": "series"
+    },
+    {
+      "id": "series-sherlock-s01e01#t5",
+      "baseId": "series-sherlock-s01e01",
+      "file": "Sherlock.S01E01.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Sherlock",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 19885,
+      "category": "series"
+    },
+    {
+      "id": "series-chernobyl-s01e01#t0",
+      "baseId": "series-chernobyl-s01e01",
+      "file": "Chernobyl.S01E01.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Chernobyl",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 87108,
+      "category": "series"
+    },
+    {
+      "id": "series-chernobyl-s01e01#s0",
+      "baseId": "series-chernobyl-s01e01",
+      "file": "Chernobyl S01E01 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Chernobyl",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 87108,
+      "category": "series"
+    },
+    {
+      "id": "series-chernobyl-s01e01#t1",
+      "baseId": "series-chernobyl-s01e01",
+      "file": "Chernobyl.S01E01.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Chernobyl",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 87108,
+      "category": "series"
+    },
+    {
+      "id": "series-chernobyl-s01e01#t2",
+      "baseId": "series-chernobyl-s01e01",
+      "file": "Chernobyl.S01E01.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Chernobyl",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 87108,
+      "category": "series"
+    },
+    {
+      "id": "series-chernobyl-s01e01#t3",
+      "baseId": "series-chernobyl-s01e01",
+      "file": "Chernobyl.S01E01.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Chernobyl",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 87108,
+      "category": "series"
+    },
+    {
+      "id": "series-chernobyl-s01e01#t4",
+      "baseId": "series-chernobyl-s01e01",
+      "file": "Chernobyl.S01E01.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Chernobyl",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 87108,
+      "category": "series"
+    },
+    {
+      "id": "series-chernobyl-s01e01#t5",
+      "baseId": "series-chernobyl-s01e01",
+      "file": "Chernobyl.S01E01.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Chernobyl",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 87108,
+      "category": "series"
+    },
+    {
+      "id": "series-stranger-things-s04e01#t0",
+      "baseId": "series-stranger-things-s04e01",
+      "file": "Stranger.Things.S04E01.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Stranger Things",
+        "year": null,
+        "season": 4,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 66732,
+      "category": "series"
+    },
+    {
+      "id": "series-stranger-things-s04e01#s0",
+      "baseId": "series-stranger-things-s04e01",
+      "file": "Stranger Things S04E01 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Stranger Things",
+        "year": null,
+        "season": 4,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 66732,
+      "category": "series"
+    },
+    {
+      "id": "series-stranger-things-s04e01#t1",
+      "baseId": "series-stranger-things-s04e01",
+      "file": "Stranger.Things.S04E01.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Stranger Things",
+        "year": null,
+        "season": 4,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 66732,
+      "category": "series"
+    },
+    {
+      "id": "series-stranger-things-s04e01#t2",
+      "baseId": "series-stranger-things-s04e01",
+      "file": "Stranger.Things.S04E01.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Stranger Things",
+        "year": null,
+        "season": 4,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 66732,
+      "category": "series"
+    },
+    {
+      "id": "series-stranger-things-s04e01#t3",
+      "baseId": "series-stranger-things-s04e01",
+      "file": "Stranger.Things.S04E01.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Stranger Things",
+        "year": null,
+        "season": 4,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 66732,
+      "category": "series"
+    },
+    {
+      "id": "series-stranger-things-s04e01#t4",
+      "baseId": "series-stranger-things-s04e01",
+      "file": "Stranger.Things.S04E01.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Stranger Things",
+        "year": null,
+        "season": 4,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 66732,
+      "category": "series"
+    },
+    {
+      "id": "series-stranger-things-s04e01#t5",
+      "baseId": "series-stranger-things-s04e01",
+      "file": "Stranger.Things.S04E01.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Stranger Things",
+        "year": null,
+        "season": 4,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": 66732,
+      "category": "series"
+    },
+    {
+      "id": "series-x-marker#t0",
+      "baseId": "series-x-marker",
+      "file": "Show.Name.1x02.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 2,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-x-marker#s0",
+      "baseId": "series-x-marker",
+      "file": "Show Name 1x02 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 2,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-x-marker#t1",
+      "baseId": "series-x-marker",
+      "file": "Show.Name.1x02.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 2,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-x-marker#t2",
+      "baseId": "series-x-marker",
+      "file": "Show.Name.1x02.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 2,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-x-marker#t3",
+      "baseId": "series-x-marker",
+      "file": "Show.Name.1x02.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 2,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-x-marker#t4",
+      "baseId": "series-x-marker",
+      "file": "Show.Name.1x02.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 2,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-x-marker#t5",
+      "baseId": "series-x-marker",
+      "file": "Show.Name.1x02.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 2,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-season-episode-words#t0",
+      "baseId": "series-season-episode-words",
+      "file": "Show.Name.Season.1.Episode.5.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-season-episode-words#s0",
+      "baseId": "series-season-episode-words",
+      "file": "Show Name Season 1 Episode 5 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-season-episode-words#t1",
+      "baseId": "series-season-episode-words",
+      "file": "Show.Name.Season.1.Episode.5.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-season-episode-words#t2",
+      "baseId": "series-season-episode-words",
+      "file": "Show.Name.Season.1.Episode.5.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-season-episode-words#t3",
+      "baseId": "series-season-episode-words",
+      "file": "Show.Name.Season.1.Episode.5.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-season-episode-words#t4",
+      "baseId": "series-season-episode-words",
+      "file": "Show.Name.Season.1.Episode.5.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-season-episode-words#t5",
+      "baseId": "series-season-episode-words",
+      "file": "Show.Name.Season.1.Episode.5.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-s01-e05#t0",
+      "baseId": "series-s01-e05",
+      "file": "Show.Name.S01.E05.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-s01-e05#s0",
+      "baseId": "series-s01-e05",
+      "file": "Show Name S01 E05 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-s01-e05#t1",
+      "baseId": "series-s01-e05",
+      "file": "Show.Name.S01.E05.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-s01-e05#t2",
+      "baseId": "series-s01-e05",
+      "file": "Show.Name.S01.E05.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-s01-e05#t3",
+      "baseId": "series-s01-e05",
+      "file": "Show.Name.S01.E05.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-s01-e05#t4",
+      "baseId": "series-s01-e05",
+      "file": "Show.Name.S01.E05.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-s01-e05#t5",
+      "baseId": "series-s01-e05",
+      "file": "Show.Name.S01.E05.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-ep#t0",
+      "baseId": "series-absolute-ep",
+      "file": "Show.Name.EP05.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-ep#s0",
+      "baseId": "series-absolute-ep",
+      "file": "Show Name EP05 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-ep#t1",
+      "baseId": "series-absolute-ep",
+      "file": "Show.Name.EP05.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-ep#t2",
+      "baseId": "series-absolute-ep",
+      "file": "Show.Name.EP05.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-ep#t3",
+      "baseId": "series-absolute-ep",
+      "file": "Show.Name.EP05.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-ep#t4",
+      "baseId": "series-absolute-ep",
+      "file": "Show.Name.EP05.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-ep#t5",
+      "baseId": "series-absolute-ep",
+      "file": "Show.Name.EP05.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-e#t0",
+      "baseId": "series-absolute-e",
+      "file": "Show.Name.E05.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-e#s0",
+      "baseId": "series-absolute-e",
+      "file": "Show Name E05 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-e#t1",
+      "baseId": "series-absolute-e",
+      "file": "Show.Name.E05.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-e#t2",
+      "baseId": "series-absolute-e",
+      "file": "Show.Name.E05.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-e#t3",
+      "baseId": "series-absolute-e",
+      "file": "Show.Name.E05.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-e#t4",
+      "baseId": "series-absolute-e",
+      "file": "Show.Name.E05.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-absolute-e#t5",
+      "baseId": "series-absolute-e",
+      "file": "Show.Name.E05.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-season-episode#t0",
+      "baseId": "series-cn-season-episode",
+      "file": "剧集名.第2季.第08集.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 2,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-season-episode#s0",
+      "baseId": "series-cn-season-episode",
+      "file": "剧集名 第2季 第08集 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 2,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-season-episode#t1",
+      "baseId": "series-cn-season-episode",
+      "file": "剧集名.第2季.第08集.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 2,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-season-episode#t2",
+      "baseId": "series-cn-season-episode",
+      "file": "剧集名.第2季.第08集.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 2,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-season-episode#t3",
+      "baseId": "series-cn-season-episode",
+      "file": "剧集名.第2季.第08集.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 2,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-season-episode#t4",
+      "baseId": "series-cn-season-episode",
+      "file": "剧集名.第2季.第08集.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 2,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-season-episode#t5",
+      "baseId": "series-cn-season-episode",
+      "file": "剧集名.第2季.第08集.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 2,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-episode#t0",
+      "baseId": "series-cn-episode",
+      "file": "剧集名.第08集.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": null,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-episode#s0",
+      "baseId": "series-cn-episode",
+      "file": "剧集名 第08集 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": null,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-episode#t1",
+      "baseId": "series-cn-episode",
+      "file": "剧集名.第08集.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": null,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-episode#t2",
+      "baseId": "series-cn-episode",
+      "file": "剧集名.第08集.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": null,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-episode#t3",
+      "baseId": "series-cn-episode",
+      "file": "剧集名.第08集.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": null,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-episode#t4",
+      "baseId": "series-cn-episode",
+      "file": "剧集名.第08集.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": null,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-episode#t5",
+      "baseId": "series-cn-episode",
+      "file": "剧集名.第08集.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": null,
+        "episode": 8,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-name-s01e05#t0",
+      "baseId": "series-cn-name-s01e05",
+      "file": "剧集名.S01E05.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-name-s01e05#s0",
+      "baseId": "series-cn-name-s01e05",
+      "file": "剧集名 S01E05 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-name-s01e05#t1",
+      "baseId": "series-cn-name-s01e05",
+      "file": "剧集名.S01E05.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-name-s01e05#t2",
+      "baseId": "series-cn-name-s01e05",
+      "file": "剧集名.S01E05.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-name-s01e05#t3",
+      "baseId": "series-cn-name-s01e05",
+      "file": "剧集名.S01E05.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-name-s01e05#t4",
+      "baseId": "series-cn-name-s01e05",
+      "file": "剧集名.S01E05.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-cn-name-s01e05#t5",
+      "baseId": "series-cn-name-s01e05",
+      "file": "剧集名.S01E05.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-season-dir#t0",
+      "baseId": "series-bare-episode-season-dir",
+      "file": "Show Name - 05 - Title 1080p BluRay x264-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-season-dir#t1",
+      "baseId": "series-bare-episode-season-dir",
+      "file": "Show Name - 05 - Title 2160p UHD BluRay x265-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-season-dir#t2",
+      "baseId": "series-bare-episode-season-dir",
+      "file": "Show Name - 05 - Title 720p WEB-DL x264-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-season-dir#t3",
+      "baseId": "series-bare-episode-season-dir",
+      "file": "Show Name - 05 - Title 1080p WEB-DL DDP5.1 H.264-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-season-dir#t4",
+      "baseId": "series-bare-episode-season-dir",
+      "file": "Show Name - 05 - Title 1080p HEVC HDR10 中字.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-season-dir#t5",
+      "baseId": "series-bare-episode-season-dir",
+      "file": "Show Name - 05 - Title 4K HDR 中英双字.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-cn-dir#t0",
+      "baseId": "series-bare-episode-cn-dir",
+      "file": "剧集名 - 05 1080p BluRay x264-GRP.mkv",
+      "parent": "第一季",
+      "grandparent": "剧集名",
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-cn-dir#t1",
+      "baseId": "series-bare-episode-cn-dir",
+      "file": "剧集名 - 05 2160p UHD BluRay x265-GRP.mkv",
+      "parent": "第一季",
+      "grandparent": "剧集名",
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-cn-dir#t2",
+      "baseId": "series-bare-episode-cn-dir",
+      "file": "剧集名 - 05 720p WEB-DL x264-GRP.mkv",
+      "parent": "第一季",
+      "grandparent": "剧集名",
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-cn-dir#t3",
+      "baseId": "series-bare-episode-cn-dir",
+      "file": "剧集名 - 05 1080p WEB-DL DDP5.1 H.264-GRP.mkv",
+      "parent": "第一季",
+      "grandparent": "剧集名",
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-cn-dir#t4",
+      "baseId": "series-bare-episode-cn-dir",
+      "file": "剧集名 - 05 1080p HEVC HDR10 中字.mkv",
+      "parent": "第一季",
+      "grandparent": "剧集名",
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-bare-episode-cn-dir#t5",
+      "baseId": "series-bare-episode-cn-dir",
+      "file": "剧集名 - 05 4K HDR 中英双字.mkv",
+      "parent": "第一季",
+      "grandparent": "剧集名",
+      "expect": {
+        "title": "剧集名",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-specials-dir#t0",
+      "baseId": "series-specials-dir",
+      "file": "Show Name - 01 1080p BluRay x264-GRP.mkv",
+      "parent": "Specials",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 0,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-specials-dir#t1",
+      "baseId": "series-specials-dir",
+      "file": "Show Name - 01 2160p UHD BluRay x265-GRP.mkv",
+      "parent": "Specials",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 0,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-specials-dir#t2",
+      "baseId": "series-specials-dir",
+      "file": "Show Name - 01 720p WEB-DL x264-GRP.mkv",
+      "parent": "Specials",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 0,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-specials-dir#t3",
+      "baseId": "series-specials-dir",
+      "file": "Show Name - 01 1080p WEB-DL DDP5.1 H.264-GRP.mkv",
+      "parent": "Specials",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 0,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-specials-dir#t4",
+      "baseId": "series-specials-dir",
+      "file": "Show Name - 01 1080p HEVC HDR10 中字.mkv",
+      "parent": "Specials",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 0,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-specials-dir#t5",
+      "baseId": "series-specials-dir",
+      "file": "Show Name - 01 4K HDR 中英双字.mkv",
+      "parent": "Specials",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 0,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-title-from-dir#t0",
+      "baseId": "series-title-from-dir",
+      "file": "S01E05.1080p.BluRay.x264-GRP.mkv",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-title-from-dir#s0",
+      "baseId": "series-title-from-dir",
+      "file": "S01E05 1080p BluRay x264-GRP.mkv",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-title-from-dir#t1",
+      "baseId": "series-title-from-dir",
+      "file": "S01E05.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-title-from-dir#t2",
+      "baseId": "series-title-from-dir",
+      "file": "S01E05.720p.WEB-DL.x264-GRP.mkv",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-title-from-dir#t3",
+      "baseId": "series-title-from-dir",
+      "file": "S01E05.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-title-from-dir#t4",
+      "baseId": "series-title-from-dir",
+      "file": "S01E05.1080p.HEVC.HDR10.中字.mkv",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-title-from-dir#t5",
+      "baseId": "series-title-from-dir",
+      "file": "S01E05.4K.HDR.中英双字.mkv",
+      "parent": "Show Name",
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": 1,
+        "episode": 5,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-marker-in-group-trap#t0",
+      "baseId": "series-marker-in-group-trap",
+      "file": "Show.Name.x264-S01E05GRP.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-marker-in-group-trap#s0",
+      "baseId": "series-marker-in-group-trap",
+      "file": "Show Name x264-S01E05GRP 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-marker-in-group-trap#t1",
+      "baseId": "series-marker-in-group-trap",
+      "file": "Show.Name.x264-S01E05GRP.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-marker-in-group-trap#t2",
+      "baseId": "series-marker-in-group-trap",
+      "file": "Show.Name.x264-S01E05GRP.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-marker-in-group-trap#t3",
+      "baseId": "series-marker-in-group-trap",
+      "file": "Show.Name.x264-S01E05GRP.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-marker-in-group-trap#t4",
+      "baseId": "series-marker-in-group-trap",
+      "file": "Show.Name.x264-S01E05GRP.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "series-marker-in-group-trap#t5",
+      "baseId": "series-marker-in-group-trap",
+      "file": "Show.Name.x264-S01E05GRP.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Show Name",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-not-episode#t0",
+      "baseId": "trap-year-not-episode",
+      "file": "Movie.Title.2019.1080p.BluRay.x264-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Movie Title",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-not-episode#s0",
+      "baseId": "trap-year-not-episode",
+      "file": "Movie Title 2019 1080p BluRay x264-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Movie Title",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-not-episode#t1",
+      "baseId": "trap-year-not-episode",
+      "file": "Movie.Title.2019.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Movie Title",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-not-episode#t2",
+      "baseId": "trap-year-not-episode",
+      "file": "Movie.Title.2019.720p.WEB-DL.x264-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Movie Title",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-not-episode#t3",
+      "baseId": "trap-year-not-episode",
+      "file": "Movie.Title.2019.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Movie Title",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-not-episode#t4",
+      "baseId": "trap-year-not-episode",
+      "file": "Movie.Title.2019.1080p.HEVC.HDR10.中字.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Movie Title",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-not-episode#t5",
+      "baseId": "trap-year-not-episode",
+      "file": "Movie.Title.2019.4K.HDR.中英双字.mkv",
+      "parent": "Season 1",
+      "grandparent": "Show Name",
+      "expect": {
+        "title": "Movie Title",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-after-resolution#t0",
+      "baseId": "trap-year-after-resolution",
+      "file": "The.Movie.1080p.2019.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Movie",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-after-resolution#s0",
+      "baseId": "trap-year-after-resolution",
+      "file": "The Movie 1080p 2019 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Movie",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-after-resolution#t1",
+      "baseId": "trap-year-after-resolution",
+      "file": "The.Movie.1080p.2019.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Movie",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-after-resolution#t2",
+      "baseId": "trap-year-after-resolution",
+      "file": "The.Movie.1080p.2019.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Movie",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-after-resolution#t3",
+      "baseId": "trap-year-after-resolution",
+      "file": "The.Movie.1080p.2019.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Movie",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-after-resolution#t4",
+      "baseId": "trap-year-after-resolution",
+      "file": "The.Movie.1080p.2019.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Movie",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-year-after-resolution#t5",
+      "baseId": "trap-year-after-resolution",
+      "file": "The.Movie.1080p.2019.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "The Movie",
+        "year": 2019,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-only-year-title#t0",
+      "baseId": "trap-only-year-title",
+      "file": "1917.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-only-year-title#s0",
+      "baseId": "trap-only-year-title",
+      "file": "1917 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-only-year-title#t1",
+      "baseId": "trap-only-year-title",
+      "file": "1917.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-only-year-title#t2",
+      "baseId": "trap-only-year-title",
+      "file": "1917.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-only-year-title#t3",
+      "baseId": "trap-only-year-title",
+      "file": "1917.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-only-year-title#t4",
+      "baseId": "trap-only-year-title",
+      "file": "1917.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-only-year-title#t5",
+      "baseId": "trap-only-year-title",
+      "file": "1917.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "1917",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-resolution-only#t0",
+      "baseId": "trap-resolution-only",
+      "file": "2160p.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2160p",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-resolution-only#s0",
+      "baseId": "trap-resolution-only",
+      "file": "2160p 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2160p",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-resolution-only#t1",
+      "baseId": "trap-resolution-only",
+      "file": "2160p.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2160p",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-resolution-only#t2",
+      "baseId": "trap-resolution-only",
+      "file": "2160p.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2160p",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-resolution-only#t3",
+      "baseId": "trap-resolution-only",
+      "file": "2160p.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2160p",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-resolution-only#t4",
+      "baseId": "trap-resolution-only",
+      "file": "2160p.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2160p",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-resolution-only#t5",
+      "baseId": "trap-resolution-only",
+      "file": "2160p.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "2160p",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-web-in-title#t0",
+      "baseId": "trap-web-in-title",
+      "file": "Web.of.Lies.S01E01.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Web of Lies",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-web-in-title#s0",
+      "baseId": "trap-web-in-title",
+      "file": "Web of Lies S01E01 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Web of Lies",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-web-in-title#t1",
+      "baseId": "trap-web-in-title",
+      "file": "Web.of.Lies.S01E01.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Web of Lies",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-web-in-title#t2",
+      "baseId": "trap-web-in-title",
+      "file": "Web.of.Lies.S01E01.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Web of Lies",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-web-in-title#t3",
+      "baseId": "trap-web-in-title",
+      "file": "Web.of.Lies.S01E01.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Web of Lies",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-web-in-title#t4",
+      "baseId": "trap-web-in-title",
+      "file": "Web.of.Lies.S01E01.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Web of Lies",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-web-in-title#t5",
+      "baseId": "trap-web-in-title",
+      "file": "Web.of.Lies.S01E01.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Web of Lies",
+        "year": null,
+        "season": 1,
+        "episode": 1,
+        "isSeries": true
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-no-year-movie#t0",
+      "baseId": "trap-no-year-movie",
+      "file": "Movie.Title.1080p.BluRay.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Movie Title",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-no-year-movie#s0",
+      "baseId": "trap-no-year-movie",
+      "file": "Movie Title 1080p BluRay x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Movie Title",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-no-year-movie#t1",
+      "baseId": "trap-no-year-movie",
+      "file": "Movie.Title.2160p.UHD.BluRay.x265-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Movie Title",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-no-year-movie#t2",
+      "baseId": "trap-no-year-movie",
+      "file": "Movie.Title.720p.WEB-DL.x264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Movie Title",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-no-year-movie#t3",
+      "baseId": "trap-no-year-movie",
+      "file": "Movie.Title.1080p.WEB-DL.DDP5.1.H.264-GRP.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Movie Title",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-no-year-movie#t4",
+      "baseId": "trap-no-year-movie",
+      "file": "Movie.Title.1080p.HEVC.HDR10.中字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Movie Title",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    },
+    {
+      "id": "trap-no-year-movie#t5",
+      "baseId": "trap-no-year-movie",
+      "file": "Movie.Title.4K.HDR.中英双字.mkv",
+      "parent": null,
+      "grandparent": null,
+      "expect": {
+        "title": "Movie Title",
+        "year": null,
+        "season": null,
+        "episode": null,
+        "isSeries": false
+      },
+      "tmdbId": null,
+      "category": "trap"
+    }
+  ]
+}

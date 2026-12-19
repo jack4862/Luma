@@ -1,0 +1,246 @@
+/* 媒体库：问候与扫描入口 → 继续观看 → 全部媒体。 */
+
+.lib {
+  display: grid;
+  gap: var(--space-6);
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}
+
+.lib__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.lib__head-text {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.lib__greeting {
+  font-size: var(--font-size-hero);
+}
+
+.lib__sub {
+  color: var(--text-muted);
+}
+
+.lib__scan {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.lib__scans {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.lib__section {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.section__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.section__title {
+  font-size: var(--font-size-lg);
+}
+
+.section__count {
+  color: var(--text-faint);
+  font-size: var(--font-size-sm);
+}
+
+.lib__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.lib__search {
+  flex: 1 1 220px;
+  min-width: 180px;
+}
+
+.lib__more {
+  display: grid;
+  place-items: center;
+  padding: var(--space-3) 0;
+}
+
+/* ── 继续观看：横向 16:9 ──────────────────────────────── */
+.crow {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 248px;
+  gap: var(--space-4);
+  padding-bottom: var(--space-2);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+}
+
+/* ── 全部媒体：2:3 网格 ───────────────────────────────── */
+.mgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: var(--space-4);
+}
+
+.mcard {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.mcard__cover {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.mcard__cover--landscape {
+  aspect-ratio: 16 / 9;
+}
+
+/* 整张封面都是播放命中区。 */
+.mcard__play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+
+.mcard__play::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--scrim-soft);
+  opacity: 0;
+  transition: opacity var(--motion-hover);
+}
+
+.mcard__play:hover::before,
+.mcard__play:focus-visible::before,
+.mcard__play--pending::before {
+  opacity: 1;
+}
+
+.mcard__play-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ember);
+  color: var(--on-ember);
+  opacity: 0;
+  transform: scale(0.92);
+  transition:
+    opacity var(--motion-hover),
+    transform var(--motion-hover);
+}
+
+.mcard__play:hover .mcard__play-icon,
+.mcard__play:focus-visible .mcard__play-icon,
+.mcard__play--pending .mcard__play-icon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.mcard__progress {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 0;
+  pointer-events: none;
+}
+
+.mcard__badges {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  display: grid;
+  gap: var(--space-1);
+  justify-items: start;
+  pointer-events: none;
+}
+
+.mcard__title {
+  margin-top: var(--space-2);
+  overflow: hidden;
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mcard__sub {
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mcard__actions {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.mcard__link {
+  min-height: var(--hit-min);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mcard__link:hover {
+  color: var(--text);
+}
+
+.mcard--skeleton .mcard__cover {
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+}
+
+.mcard--skeleton .mcard__cover--landscape {
+  aspect-ratio: 16 / 9;
+}
+
+.mcard__line {
+  height: 14px;
+  margin-top: var(--space-2);
+}
+
+.mcard__line--short {
+  width: 62%;
+}
